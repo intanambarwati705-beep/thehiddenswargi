@@ -1,0 +1,157 @@
+/* ==========================================================================
+   The Hidden Swargi Coffee Roastery - Custom Stylesheet
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-espresso: #25140b;
+  --color-brown-dark: #351c10;
+  --color-brown: #3b2214;
+  --color-warm-wood: #4d2d1b;
+  --color-amber: #a06e30;
+  --color-caramel: #b07d38;
+  --color-gold: #c9934e;
+  --color-cream-light: #fdfbf7;
+  --color-cream: #f7f3eb;
+  --color-cream-dark: #eee7db;
+  --font-serif: 'Playfair Display', serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-cream-light);
+  color: #2d2621;
+  overflow-x: hidden;
+}
+
+/* Typography Helpers */
+.font-serif-title {
+  font-family: var(--font-serif);
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant);
+}
+
+/* Arch & Mask Shapes */
+.arch-window {
+  border-radius: 260px 260px 200px 200px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(37, 20, 11, 0.45);
+}
+
+.arch-card {
+  border-radius: 120px 120px 24px 24px;
+}
+
+/* Subtle Vignette & Gradient Overlays */
+.hero-vignette {
+  background: radial-gradient(circle at center, rgba(37, 20, 11, 0.65) 0%, rgba(20, 10, 5, 0.94) 100%);
+}
+
+.bg-pattern-coffee {
+  background-color: #2b170c;
+  background-image: radial-gradient(#a06e30 0.75px, transparent 0.75px), radial-gradient(#a06e30 0.75px, #2b170c 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  opacity: 0.96;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1ebd9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-amber);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brown);
+}
+
+/* Button & Card Micro-Interactions */
+.btn-pill-amber {
+  background: linear-gradient(135deg, #b07d38 0%, #8f5c22 100%);
+  color: #fff;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 15px rgba(176, 125, 56, 0.35);
+}
+
+.btn-pill-amber:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(176, 125, 56, 0.5);
+}
+
+.btn-pill-cream {
+  background-color: var(--color-cream-light);
+  color: var(--color-espresso);
+  border: 1px solid rgba(176, 125, 56, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-pill-cream:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Menu & Testimonial Cards */
+.menu-card {
+  transition: all 0.35s ease;
+  border: 1px solid rgba(176, 125, 56, 0.12);
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(43, 23, 12, 0.1);
+  border-color: rgba(176, 125, 56, 0.35);
+}
+
+/* Floating WhatsApp Animation */
+@keyframes pulse-subtle {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
+  }
+}
+
+.pulse-wa {
+  animation: pulse-subtle 3s infinite ease-in-out;
+}
+
+/* Accordion Transition */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out, padding 0.3s ease;
+}
+
+.faq-answer.open {
+  max-height: 350px;
+  transition: max-height 0.5s ease-in;
+}
+
+.faq-icon {
+  transition: transform 0.3s ease;
+}
+
+.faq-icon.rotated {
+  transform: rotate(180deg);
+}
