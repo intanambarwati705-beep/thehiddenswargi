@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hidden Swargi - Coffee Roastery & Slowbar Solo</title>
+  <meta name="description" content="The Hidden Swargi Coffee Roastery & Slowbar di Surakarta (Solo). Tempat ngopi tenang bernuansa Joglo modern, specialty coffee, signature poured tiramisu, dan WFC cozy.">
+  <meta name="keywords" content="The Hidden Swargi, coffee shop solo, roastery solo, tempat nugas solo, poured tiramisu solo, cafe joglo solo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Hidden Swargi - Coffee Roastery & Slowbar Solo">
+  <meta property="og:description" content="A Hidden Place for Great Coffee. Roasterwork, Slowbar, dan Poured Tiramisu di jantung Kota Solo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/swargi-facade-clean.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#25140b',
+            'espresso-dark': '#1a0e07',
+            brown: '#3b2214',
+            amber: '#a06e30',
+            caramel: '#b07d38',
+            gold: '#c9934e',
+            cream: '#fdfbf7',
+            'cream-dark': '#f4ede2',
+            'warm-gray': '#695f57'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            editorial: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#fdfbf7] text-[#2d2621] antialiased selection:bg-[#a06e30] selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <aside aria-label="Pengumuman" class="bg-[#25140b] text-[#f4ede2] text-xs py-2 px-4 border-b border-[#a06e30]/30 hidden sm:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center tracking-wide">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Buka Setiap Hari:</strong> 07.00 – 00.00 WIB • Jl. Jageran No. 1, Ketelan, Solo</span>
+      </div>
+      <div class="flex items-center space-x-6 text-xs">
+        <a href="space.html" class="hover:text-[#c9934e] transition-colors"><i class="fa-solid fa-wifi mr-1 text-[#c9934e]"></i> Wi-Fi Kencang & Colokan</a>
+        <a href="#location" class="hover:text-[#c9934e] transition-colors"><i class="fa-solid fa-square-parking mr-1 text-[#c9934e]"></i> Parkir Mobil Tersedia</a>
+        <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="hover:text-[#c9934e] transition-colors"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- HEADER & NAVBAR -->
+  <header id="navbar" class="relative w-full z-40 py-4 bg-[#25140b] border-b border-[#a06e30]/20 shadow-md">
+    <div id="nav-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+        <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-10 h-10 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+        <div class="text-left">
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+            The Hidden Swargi
+          </span>
+          <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+            Roastery & Slowbar Solo
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-white/90">
+        <a href="index.html" class="text-[#c9934e] font-bold border-b-2 border-[#c9934e] pb-0.5">Beranda</a>
+        <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+        <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+        <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+        <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+        <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+          <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+          <span>Pesan Online</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-[#c9934e] p-2 focus:outline-none" aria-label="Buka Menu">
+        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OUT DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-[#25140b]/98 text-white transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#a06e30]/30">
+        <a href="index.html" class="flex items-center space-x-3">
+          <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-9 h-9 rounded-full object-cover border border-[#c9934e]/50">
+          <span class="font-serif text-xl font-bold">The Hidden Swargi</span>
+        </a>
+        <button id="close-mobile-menu" class="text-white hover:text-[#c9934e] text-2xl" aria-label="Tutup Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col space-y-4 pt-8 text-lg font-serif">
+        <a href="index.html" class="mobile-nav-link text-[#c9934e] font-bold py-1">Beranda</a>
+        <a href="menu.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Daftar Menu Lengkap</a>
+        <a href="space.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Suasana & Ruang</a>
+        <a href="bulk-order.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Paket Bulk Order & Catering</a>
+        <a href="articles.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Artikel & Cerita</a>
+        <a href="feedback.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kritik & Saran</a>
+        <a href="contact.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kontak & Lokasi</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3 pt-6 border-t border-[#a06e30]/30">
+      <button class="open-delivery-modal w-full py-3 rounded-full text-center font-semibold text-sm bg-white/10 hover:bg-white/20 transition-all flex items-center justify-center space-x-2">
+        <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+        <span>Pesan via GoFood / Grab / Shopee</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative min-h-[85vh] flex items-center justify-center overflow-hidden bg-pattern-coffee text-white py-16 lg:py-24">
+    <!-- Dark Vignette Overlay -->
+    <div class="absolute inset-0 hero-vignette pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 text-center flex flex-col items-center">
+      
+      <!-- Slide 1 -->
+      <div class="hero-slide transition-opacity duration-1000 ease-out flex flex-col items-center">
+        <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-3 underline decoration-[#c9934e]/50 underline-offset-8">
+          A Hidden Place For Great Coffee
+        </span>
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-4 leading-tight drop-shadow-md">
+          The Hidden Swargi <br class="hidden sm:inline">Coffee Roastery
+        </h1>
+        <p class="font-editorial italic text-2xl sm:text-3xl text-[#f4ede2]/90 mb-8 max-w-2xl font-light">
+          Roasterwork and Slowbar
+        </p>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide absolute transition-opacity duration-1000 ease-out flex flex-col items-center opacity-0 pointer-events-none">
+        <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-3 underline decoration-[#c9934e]/50 underline-offset-8">
+          Artisanal Beans & Manual Brew
+        </span>
+        <h2 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-4 leading-tight drop-shadow-md">
+          Dedikasi Rasa di <br class="hidden sm:inline">Setiap Biji Kopi
+        </h2>
+        <p class="font-editorial italic text-2xl sm:text-3xl text-[#f4ede2]/90 mb-8 max-w-2xl font-light">
+          Single Origin Nusantara & Slow Bar Experience
+        </p>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide absolute transition-opacity duration-1000 ease-out flex flex-col items-center opacity-0 pointer-events-none">
+        <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-3 underline decoration-[#c9934e]/50 underline-offset-8">
+          Your Cozy Escape in the Heart of Solo
+        </span>
+        <h2 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-4 leading-tight drop-shadow-md">
+          Ruang Tenang di <br class="hidden sm:inline">Dalam Gang 
+        </h2>
+        <p class="font-editorial italic text-2xl sm:text-3xl text-[#f4ede2]/90 mb-8 max-w-2xl font-light">
+          Revitalisasi Rumah Joglo & Suasana Teduh Asri
+        </p>
+      </div>
+
+      <!-- Dual CTA Buttons -->
+      <div class="flex flex-col sm:flex-row items-center gap-4 mb-10 z-20">
+        <a href="menu.html" class="btn-pill-amber w-full sm:w-auto px-8 py-3.5 rounded-full text-base font-serif italic font-bold tracking-wide flex items-center justify-center space-x-3">
+          <span>View Menu</span>
+          <span class="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center text-xs ml-2">
+            <i class="fa-solid fa-angles-right"></i>
+          </span>
+        </a>
+        <a href="space.html" class="btn-pill-cream w-full sm:w-auto px-8 py-3.5 rounded-full text-base font-serif italic font-bold tracking-wide flex items-center justify-center space-x-3">
+          <span>Explore Our Space</span>
+          <span class="w-7 h-7 rounded-full bg-[#3b2214]/10 flex items-center justify-center text-xs ml-2">
+            <i class="fa-solid fa-angles-right"></i>
+          </span>
+        </a>
+      </div>
+
+      <!-- Slide Dots Indicators -->
+      <div class="flex items-center space-x-2 mb-10 z-20">
+        <button class="hero-dot w-8 h-2.5 rounded-full bg-[#c9934e] transition-all duration-300" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- CENTERPIECE: Arch Window Frame featuring Real Swargi Facade -->
+      <div class="relative w-full max-w-xl mx-auto mt-2 group">
+        <div class="arch-window border-4 border-[#c9934e]/40 relative bg-[#1a0e07] aspect-[4/3] overflow-hidden">
+          <img src="assets/images/swargi-facade-clean.jpg" alt="Fasad Bangunan The Hidden Swargi Solo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#25140b]/80 via-transparent to-transparent"></div>
+          
+          <div class="absolute bottom-4 left-6 right-6 flex justify-between items-end text-left">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-[#c9934e] font-semibold">Ketelan, Banjarsari</span>
+              <p class="font-serif text-lg font-bold text-white">The Hidden Gem of Surakarta</p>
+            </div>
+            <a href="#location" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-white/20 backdrop-blur-md hover:bg-white/30 text-white flex items-center space-x-1.5 transition-colors">
+              <i class="fa-solid fa-location-dot text-[#c9934e]"></i>
+              <span>Petunjuk Arah</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Badges -->
+        <div class="absolute -top-4 -left-4 sm:-left-8 bg-[#25140b] text-[#f4ede2] border border-[#a06e30]/40 rounded-2xl p-3 shadow-xl flex items-center space-x-3 backdrop-blur-md">
+          <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 flex items-center justify-center text-[#c9934e] text-lg">
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div class="text-left pr-2">
+            <span class="block text-xs text-white/70">Rating Google</span>
+            <span class="font-bold text-sm text-[#c9934e]">4.9 / 5.0 (500+ Ulasan)</span>
+          </div>
+        </div>
+
+        <div class="absolute -bottom-4 -right-4 sm:-right-8 bg-[#25140b] text-[#f4ede2] border border-[#a06e30]/40 rounded-2xl p-3 shadow-xl flex items-center space-x-3 backdrop-blur-md">
+          <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 flex items-center justify-center text-[#c9934e] text-lg">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <div class="text-left pr-2">
+            <span class="block text-xs text-white/70">House Roastery</span>
+            <span class="font-bold text-sm text-white">100% Selected Beans</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUICK VALUE HIGHLIGHTS -->
+  <section class="bg-[#f4ede2] border-y border-[#a06e30]/20 py-8 relative z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
+        
+        <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4">
+          <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm text-[#3b2214]">Joglo Heritage</h3>
+            <p class="text-xs text-[#695f57]">Nuansa asri & adem di dalam gang</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4">
+          <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm text-[#3b2214]">WFC Sanctuary</h3>
+            <p class="text-xs text-[#695f57]">Wi-Fi kencang & colokan di tiap meja</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4">
+          <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-cake-candles"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm text-[#3b2214]">Poured Tiramisu</h3>
+            <p class="text-xs text-[#695f57]">Dessert signature terfavorit di Solo</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4">
+          <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-car-side"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm text-[#3b2214]">Parkir Mobil Luas</h3>
+            <p class="text-xs text-[#695f57]">Lahan parkir aman tepat samping gang</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+ 
+
+  <!-- ABOUT US / PHILOSOPHY SECTION -->
+  <section id="about" class="py-20 bg-[#25140b] text-[#f4ede2] relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Column: Storytelling -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center space-x-2 text-[#c9934e] text-xs uppercase font-bold tracking-widest">
+            <span class="w-6 h-[1px] bg-[#c9934e]"></span>
+            <span>Di Balik Rasa The Hidden Swargi</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+            Menemukan Ketenangan <br>di Setiap Tetes Seduhan
+          </h2>
+          <p class="text-white/80 text-sm sm:text-base leading-relaxed">
+            Terletak tersembunyi di dalam gang Jl. Jageran Solo, <strong>The Hidden Swargi</strong> lahir dari kerinduan akan tempat ngopi yang benar-benar memberikan rasa damai dan intim. Kami merestorasi rumah Joglo Jawa kuno dengan pendekatan arsitektur kontemporer rancangan <em>Mitrasasana Studio</em>—menjaga tiang-tiang kayu jati heritage tetap kokoh sambil memasang dinding kaca lebar yang menyatu dengan rimbunnya pepohonan taman.
+          </p>
+          <p class="text-white/80 text-sm sm:text-base leading-relaxed">
+            Sebagai micro-roastery, kami memanggang sendiri biji kopi arabika pilihan dari berbagai penjuru pegunungan Indonesia. Dari espresso bar bertekanan stabil hingga manual brew slow bar yang syahdu, setiap cangkir diracik dengan presisi oleh barista yang berdedikasi tinggi.
+          </p>
+
+          <!-- 3 Value Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+            <div class="p-4 rounded-2xl bg-white/5 border border-[#a06e30]/30">
+              <i class="fa-solid fa-fire text-[#c9934e] text-xl mb-2"></i>
+              <h4 class="font-bold text-sm text-white">House Roastery</h4>
+              <p class="text-xs text-white/60 mt-1">Biji kopi di-roasting mingguan untuk menjamin kesegaran aroma.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/5 border border-[#a06e30]/30">
+              <i class="fa-solid fa-hourglass-half text-[#c9934e] text-xl mb-2"></i>
+              <h4 class="font-bold text-sm text-white">Slow Bar Ritual</h4>
+              <p class="text-xs text-white/60 mt-1">Seduhan manual santai bersama barista yang komunikatif.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/5 border border-[#a06e30]/30">
+              <i class="fa-solid fa-couch text-[#c9934e] text-xl mb-2"></i>
+              <h4 class="font-bold text-sm text-white">WFC Sanctuary</h4>
+              <p class="text-xs text-white/60 mt-1">Suasana tenang, musik jazz lo-fi, dan colokan di tiap meja.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Visual Collage -->
+        <div class="lg:col-span-5 relative">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80" alt="Biji Kopi Roastery" class="rounded-2xl object-cover h-48 w-full border border-[#a06e30]/30 shadow-lg">
+              <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="Suasana Cafe Kayu" class="rounded-2xl object-cover h-64 w-full border border-[#a06e30]/30 shadow-lg">
+            </div>
+            <div class="space-y-4 pt-6">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Seduh Manual Brew" class="rounded-2xl object-cover h-64 w-full border border-[#a06e30]/30 shadow-lg">
+              <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=600&q=80" alt="Barista Swargi" class="rounded-2xl object-cover h-48 w-full border border-[#a06e30]/30 shadow-lg">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED FAVORITE MENUS SECTION -->
+  <section id="favorites" class="py-20 bg-[#fbf8f2] border-b border-[#a06e30]/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center space-x-2 text-[#a06e30] text-xs uppercase font-extrabold tracking-widest mb-2">
+            <span class="w-6 h-[2px] bg-[#a06e30]"></span>
+            <span>⭐ Paling Banyak Dipesan Pelanggan</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3b2214] leading-tight">
+            Sajian Terlaris & Favorit Swargi
+          </h2>
+          <p class="text-[#695f57] text-sm sm:text-base mt-3 leading-relaxed">
+            Dari racikan kopi mocktail yang segar, teh hijau ceremonial Uji Kyoto, hingga dessert viral yang meleleh di lidah. Tiga menu yang wajib Anda coba saat singgah ke Swargi.
+          </p>
+        </div>
+        <div class="mt-6 md:mt-0 flex items-center space-x-3 shrink-0">
+          <a href="menu.html?category=favorite" class="px-5 py-2.5 rounded-full bg-rose-50 text-rose-700 border-2 border-rose-300 font-bold text-xs uppercase tracking-wider hover:bg-rose-100 transition-colors flex items-center space-x-1.5 shadow-sm">
+            <i class="fa-solid fa-fire text-amber-500 animate-pulse"></i>
+            <span>Filter Terlaris</span>
+          </a>
+          <a href="menu.html" class="btn-pill-amber px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2">
+            <span>Semua Menu (24)</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 Highlighted Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- 1. Kopi Favorit: Coconut Macchiato -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-amber-500/60 ring-2 ring-amber-400/20 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 relative group">
+          <div class="relative h-64 overflow-hidden bg-[#eee7db]">
+            <img src="assets/images/Coconut Macchiato (met rum).jpg" alt="Coconut Macchiato" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-4 left-4 bg-gradient-to-r from-amber-600 via-rose-600 to-amber-700 text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-xl flex items-center space-x-1.5 border border-white/40 ring-2 ring-amber-400/40">
+              <i class="fa-solid fa-fire text-yellow-300 animate-pulse"></i>
+              <span>🔥 Terlaris • Kopi Favorit</span>
+            </span>
+            <span class="absolute bottom-4 right-4 bg-[#25140b]/90 text-white font-serif font-bold text-base px-4 py-1 rounded-full backdrop-blur-sm">Rp 32.000</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center space-x-2 mb-2">
+                <span class="text-[10px] uppercase font-bold text-[#a06e30] bg-[#f4ede2] px-2.5 py-0.5 rounded-full">Cold • Coffee Base</span>
+                <span class="text-[10px] uppercase font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Citrusy & Spiced</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-2">Gandasuli</h3>
+              <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+                Perpaduan double shot espresso roastery Swargi dengan sentuhan citrus lemon segar, sari rempah botanikal aromatik, dan foam halus penyeimbang rasa.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+              <a href="menu.html" class="text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1.5">
+                <i class="fa-solid fa-circle-info text-sm"></i>
+                <span>Detail di Menu</span>
+              </a>
+              <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20mau%20pesan%20menu%20favorit%20Gandasuli" target="_blank" rel="noopener" class="text-xs font-semibold text-emerald-600 hover:text-emerald-800 flex items-center space-x-1 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Non-Coffee Favorit: Matcha Latte -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-emerald-600/60 ring-2 ring-emerald-500/20 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 relative group">
+          <div class="relative h-64 overflow-hidden bg-[#eee7db]">
+            <img src="assets/images/Premium Iced Matcha Latte at Home.jpg" alt="Matcha Latte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-4 left-4 bg-gradient-to-r from-emerald-600 via-teal-600 to-amber-600 text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-xl flex items-center space-x-1.5 border border-white/40 ring-2 ring-emerald-400/40">
+              <i class="fa-solid fa-fire text-yellow-300 animate-pulse"></i>
+              <span>🔥 Terlaris • Non-Coffee</span>
+            </span>
+            <span class="absolute bottom-4 right-4 bg-[#25140b]/90 text-white font-serif font-bold text-base px-4 py-1 rounded-full backdrop-blur-sm">Rp 28.000</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center space-x-2 mb-2">
+                <span class="text-[10px] uppercase font-bold text-[#a06e30] bg-[#f4ede2] px-2.5 py-0.5 rounded-full">Hot / Iced</span>
+                <span class="text-[10px] uppercase font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">Ceremonial Grade</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-2">Matcha Latte</h3>
+              <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+                Bubuk teh hijau murni Uji Kyoto diseduh secara tradisional menggunakan bambu chasen, dipadu susu segar gurih dengan aftertaste umami yang khas.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+              <a href="menu.html" class="text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1.5">
+                <i class="fa-solid fa-circle-info text-sm"></i>
+                <span>Detail di Menu</span>
+              </a>
+              <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20mau%20pesan%20menu%20favorit%20Saveera%20Matcha" target="_blank" rel="noopener" class="text-xs font-semibold text-emerald-600 hover:text-emerald-800 flex items-center space-x-1 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Dessert / Makanan Favorit: Poured Tiramisu -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-rose-600/60 ring-2 ring-rose-500/20 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 relative group">
+          <div class="relative h-64 overflow-hidden bg-[#eee7db]">
+            <img src="assets/images/2392606047691589.jpg" alt="Poured Tiramisu Swargi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-4 left-4 bg-gradient-to-r from-rose-600 via-amber-600 to-rose-700 text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-xl flex items-center space-x-1.5 border border-white/40 ring-2 ring-rose-400/40">
+              <i class="fa-solid fa-fire text-yellow-300 animate-pulse"></i>
+              <span>🔥 Terlaris • Dessert #1</span>
+            </span>
+            <span class="absolute bottom-4 right-4 bg-[#25140b]/95 text-white font-serif font-bold text-base px-4 py-1 rounded-full backdrop-blur-sm">Rp 38.000</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center space-x-2 mb-2">
+                <span class="text-[10px] uppercase font-bold text-white bg-[#b07d38] px-2.5 py-0.5 rounded-full">Signature Dessert</span>
+                <span class="text-[10px] uppercase font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-full">Viral Solo</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-2">Poured Tiramisu</h3>
+              <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+                Biskuit ladyfingers Italia yang direndam espresso Swargi, diselimuti krim mascarpone lumer yang disiram saat disajikan, bertabur bubuk kakao murni.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+              <a href="menu.html" class="text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1.5">
+                <i class="fa-solid fa-circle-info text-sm"></i>
+                <span>Detail di Menu</span>
+              </a>
+              <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20mau%20pesan%20menu%20favorit%20Poured%20Tiramisu" target="_blank" rel="noopener" class="text-xs font-semibold text-emerald-600 hover:text-emerald-800 flex items-center space-x-1 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan Sekarang</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUR SPACE & AMBIANCE SECTION -->
+  <section id="space" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Eksplorasi Suasana</span>
+      <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#3b2214] mt-2 mb-4">
+        Sudut-Sudut Nyaman di Swargi
+      </h2>
+      <p class="text-[#695f57] text-sm sm:text-base">
+        Dari ruang ber-AC yang hening untuk produktivitas, area outdoor rindang di bawah pepohonan, hingga sudut photobox untuk mengabadikan momen kebersamaan.
+      </p>
+    </div>
+
+    <!-- Space Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Space 1: Indoor AC & Slow Bar -->
+      <div class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm hover:shadow-md transition-shadow group">
+        <div class="h-64 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Indoor AC & Slowbar Area" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <span class="absolute bottom-4 left-4 text-white font-serif font-bold text-lg">Indoor AC & Slow Bar</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+            Area sejuk berpendingin udara dengan bangku ergonomis, wangi semerbak kopi espresso, dan colokan listrik di hampir setiap meja. Ideal untuk WFC dan tugas kuliah.
+          </p>
+          <div class="flex items-center space-x-4 text-xs text-[#a06e30] font-semibold">
+            <span><i class="fa-solid fa-snowflake mr-1"></i> Full AC</span>
+            <span><i class="fa-solid fa-plug mr-1"></i> Multi Colokan</span>
+            <span><i class="fa-solid fa-volume-xmark mr-1"></i> Hening</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Space 2: Outdoor Garden -->
+      <div class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm hover:shadow-md transition-shadow group">
+        <div class="h-64 overflow-hidden relative">
+          <img src="assets/images/swargi-facade.jpg" alt="Outdoor Green Garden" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <span class="absolute bottom-4 left-4 text-white font-serif font-bold text-lg">Outdoor Green Garden</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+            Taman terbuka beratap rindangnya pepohonan hijau yang adem. Tempat terbaik untuk bersantai sore hari, bercengkerama bersama sahabat, atau smoking area.
+          </p>
+          <div class="flex items-center space-x-4 text-xs text-[#a06e30] font-semibold">
+            <span><i class="fa-solid fa-wind mr-1"></i> Asri & Teduh</span>
+            <span><i class="fa-solid fa-smoking mr-1"></i> Smoking Area</span>
+            <span><i class="fa-solid fa-paw mr-1"></i> Pet Friendly</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Space 3: Photobox Corner -->
+      <div class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm hover:shadow-md transition-shadow group">
+        <div class="h-64 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80" alt="Photobox Corner Swargi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <span class="absolute bottom-4 left-4 text-white font-serif font-bold text-lg">Photobox Corner</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs text-[#695f57] leading-relaxed mb-4">
+            Bilik photobox estetik berlampu studio untuk mengabadikan momen seru nongkrong di Swargi. Cetak foto kenangan langsung jadi dalam hitungan menit!
+          </p>
+          <div class="flex items-center space-x-4 text-xs text-[#a06e30] font-semibold">
+            <span><i class="fa-solid fa-camera-retro mr-1"></i> Studio Lighting</span>
+            <span><i class="fa-solid fa-print mr-1"></i> Cetak Instan</span>
+            <span><i class="fa-solid fa-sparkles mr-1"></i> Frame Lucu</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BULK ORDER & EVENT CATERING BANNER -->
+  <section id="catering" class="py-16 bg-[#f4ede2] border-y border-[#a06e30]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-[#25140b] rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-xl border border-[#a06e30]/40">
+        <div class="relative z-10 max-w-2xl">
+          <span class="text-xs uppercase font-bold tracking-widest text-[#c9934e]">Mobile Bar & Corporate Bulk Order</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4 text-white">
+            Bawa Kelezatan Kopi Swargi ke Acara Spesial Anda
+          </h2>
+          <p class="text-white/80 text-sm leading-relaxed mb-6">
+            Melayani pesanan botolan partai besar (Samanta, Caraka, Dahayu, Kastara) untuk meeting kantor, seminar, ulang tahun, hingga paket <strong>VW Combi Mobile Bar & Barista Rental</strong> untuk resepsi pernikahan di Solo Raya.
+          </p>
+          
+          <div class="flex flex-wrap gap-4 items-center">
+            <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20tertarik%20dengan%20paket%20Bulk%20Order%20/%20Event%20Catering" target="_blank" rel="noopener" class="btn-pill-amber px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Konsultasi Paket via WhatsApp</span>
+            </a>
+            <span class="text-xs text-white/60">
+              <i class="fa-solid fa-check text-[#c9934e] mr-1"></i> Minimal H-3 Pemesanan • Free Delivery Area Solo
+            </span>
+          </div>
+        </div>
+
+        <div class="absolute right-0 bottom-0 top-0 w-1/3 opacity-15 hidden lg:block pointer-events-none">
+          <i class="fa-solid fa-van-shuttle text-[280px] text-[#c9934e] transform translate-y-12 translate-x-8"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION (GENUINE GOOGLE REVIEWS) -->
+  <section id="testimonials" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+      <div>
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Kata Mereka</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-2">
+          Ulasan Nyata Pengunjung Swargi
+        </h2>
+      </div>
+      <div class="flex items-center space-x-3 mt-4 md:mt-0">
+        <button id="prev-testimonial" class="w-11 h-11 rounded-full bg-white border border-[#a06e30]/30 text-[#3b2214] hover:bg-[#b07d38] hover:text-white transition-all flex items-center justify-center shadow-sm" aria-label="Ulasan Sebelumnya">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button id="next-testimonial" class="w-11 h-11 rounded-full bg-white border border-[#a06e30]/30 text-[#3b2214] hover:bg-[#b07d38] hover:text-white transition-all flex items-center justify-center shadow-sm" aria-label="Ulasan Berikutnya">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Horizontal Scroll Carousel Track -->
+    <div id="testimonial-track" class="flex space-x-6 overflow-x-auto pb-6 scrollbar-none scroll-smooth">
+      
+      <!-- Review 1 -->
+      <div class="min-w-[300px] sm:min-w-[340px] max-w-[360px] bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between shrink-0">
+        <div>
+          <div class="flex text-amber-500 text-xs mb-3 space-x-1">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-[#3b2214] italic leading-relaxed mb-6">
+            "Tempatnya beneran hidden gem di dalem gang. Poured tiramisu-nya the best di Solo! Kopinya enak banget, barista ramah dan sabar jelasin menu."
+          </p>
+        </div>
+        <div class="flex items-center space-x-3 pt-4 border-t border-[#f4ede2]">
+          <div class="w-9 h-9 rounded-full bg-[#b07d38] text-white flex items-center justify-center font-bold text-xs">
+            NP
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#3b2214]">Nadia Paramitha</h4>
+            <span class="text-[10px] text-[#695f57]">Local Guide • Ulasan Google</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="min-w-[300px] sm:min-w-[340px] max-w-[360px] bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between shrink-0">
+        <div>
+          <div class="flex text-amber-500 text-xs mb-3 space-x-1">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-[#3b2214] italic leading-relaxed mb-6">
+            "Cozy pol buat nugas atau WFC. Colokan banyak, Wi-Finya kenceng dan stabil. Ada pilihan area AC adem atau outdoor rindang buat refreshing."
+          </p>
+        </div>
+        <div class="flex items-center space-x-3 pt-4 border-t border-[#f4ede2]">
+          <div class="w-9 h-9 rounded-full bg-[#3b2214] text-[#c9934e] flex items-center justify-center font-bold text-xs">
+            DA
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#3b2214]">Dimas Arya</h4>
+            <span class="text-[10px] text-[#695f57]">Freelancer • Ulasan Google</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="min-w-[300px] sm:min-w-[340px] max-w-[360px] bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between shrink-0">
+        <div>
+          <div class="flex text-amber-500 text-xs mb-3 space-x-1">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-[#3b2214] italic leading-relaxed mb-6">
+            "Konsep rumah joglo modernnya cakep banget, estetik dan adem. Terus ada photobox juga jadi seru banget buat foto-foto bareng temen."
+          </p>
+        </div>
+        <div class="flex items-center space-x-3 pt-4 border-t border-[#f4ede2]">
+          <div class="w-9 h-9 rounded-full bg-[#a06e30] text-white flex items-center justify-center font-bold text-xs">
+            SR
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#3b2214]">Siti Rahma</h4>
+            <span class="text-[10px] text-[#695f57]">Mahasiswi UNS • Ulasan Google</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="min-w-[300px] sm:min-w-[340px] max-w-[360px] bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between shrink-0">
+        <div>
+          <div class="flex text-amber-500 text-xs mb-3 space-x-1">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-[#3b2214] italic leading-relaxed mb-6">
+            "Signature mocktail kopinya Gandasuli unik banget, jarang nemu rasa yang seimbang gini di Solo. Parkir mobil juga aman ada lapak khusus samping gang."
+          </p>
+        </div>
+        <div class="flex items-center space-x-3 pt-4 border-t border-[#f4ede2]">
+          <div class="w-9 h-9 rounded-full bg-[#b07d38] text-white flex items-center justify-center font-bold text-xs">
+            RP
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#3b2214]">Rian Pratama</h4>
+            <span class="text-[10px] text-[#695f57]">Penikmat Kopi • Ulasan Google</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 5 -->
+      <div class="min-w-[300px] sm:min-w-[340px] max-w-[360px] bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between shrink-0">
+        <div>
+          <div class="flex text-amber-500 text-xs mb-3 space-x-1">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-[#3b2214] italic leading-relaxed mb-6">
+            "Slow bar experience yang berkesan. Baristanya edukatif banget jelasin karakter beans manual brew-nya. Wajib dikunjungi kalau ke Solo!"
+          </p>
+        </div>
+        <div class="flex items-center space-x-3 pt-4 border-t border-[#f4ede2]">
+          <div class="w-9 h-9 rounded-full bg-[#3b2214] text-[#c9934e] flex items-center justify-center font-bold text-xs">
+            BS
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#3b2214]">Budi Santoso</h4>
+            <span class="text-[10px] text-[#695f57]">Coffee Enthusiast • Ulasan Google</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BLOG & STORIES SECTION -->
+  <section id="blog" class="py-20 bg-[#f4ede2] border-t border-[#a06e30]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Jurnal & Cerita</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-2 mb-4">
+          Catatan Rasa dari Swargi
+        </h2>
+        <p class="text-[#695f57] text-sm">
+          Menjelajahi budaya kopi, tips produktivitas di kedai, hingga cerita hangat di sudut Kota Surakarta.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Blog Card 1 -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+          <div>
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="Coffee Shop WFC" class="h-48 w-full object-cover">
+            <div class="p-6">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#a06e30] bg-[#f4ede2] px-2.5 py-1 rounded-full">
+                Produktivitas & WFC
+              </span>
+              <h3 class="font-serif text-lg font-bold text-[#3b2214] mt-3 mb-2 leading-snug">
+                Coffee Shop: Tempat Nyaman untuk Bekerja dan Bersantai
+              </h3>
+              <p class="text-xs text-[#695f57] line-clamp-3">
+                Bagaimana desain ruang yang hening dan secangkir kopi berkarakter dapat mendongkrak fokus kerja tanpa rasa jenuh...
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button class="open-article-modal text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1" data-article-id="1">
+              <span>Baca Selengkapnya</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+          <div>
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Seni Latte Art" class="h-48 w-full object-cover">
+            <div class="p-6">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#a06e30] bg-[#f4ede2] px-2.5 py-1 rounded-full">
+                Barista Craft
+              </span>
+              <h3 class="font-serif text-lg font-bold text-[#3b2214] mt-3 mb-2 leading-snug">
+                Seni Latte Art & Slow Bar: Menyatukan Rasa & Visual
+              </h3>
+              <p class="text-xs text-[#695f57] line-clamp-3">
+                Sentuhan presisi pada micro-foam dan keindahan seduhan manual yang mengubah setiap cangkir kopi menjadi pengalaman berkesan...
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button class="open-article-modal text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1" data-article-id="2">
+              <span>Baca Selengkapnya</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+          <div>
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80" alt="Suasana Kota Solo" class="h-48 w-full object-cover">
+            <div class="p-6">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#a06e30] bg-[#f4ede2] px-2.5 py-1 rounded-full">
+                Urban Lifestyle
+              </span>
+              <h3 class="font-serif text-lg font-bold text-[#3b2214] mt-3 mb-2 leading-snug">
+                FOMO di Kota Solo: Menemukan Ruang Ketenangan
+              </h3>
+              <p class="text-xs text-[#695f57] line-clamp-3">
+                Di tengah dinamika kota yang kian berdegup, ruang-ruang tersembunyi seperti Swargi menjadi suaka untuk bernapas sejenak...
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button class="open-article-modal text-xs font-bold text-[#b07d38] hover:text-[#3b2214] flex items-center space-x-1" data-article-id="3">
+              <span>Baca Selengkapnya</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Button Direct to Dedicated Articles Page -->
+      <div class="mt-12 text-center">
+        <a href="articles.html" class="btn-pill-amber inline-flex items-center space-x-2 px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg hover:shadow-xl transition-all">
+          <span>Lihat Semua Artikel di Jurnal Swargi</span>
+          <i class="fa-solid fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION (INTERACTIVE ACCORDION) -->
+  <section id="faq" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Informasi Lengkap</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-2 mb-4">
+        Pertanyaan yang Sering Diajukan (FAQ)
+      </h2>
+      <p class="text-[#695f57] text-sm">
+        Segala hal yang perlu Anda ketahui sebelum berkunjung ke The Hidden Swargi.
+      </p>
+    </div>
+
+    <div class="space-y-4">
+      
+      <!-- FAQ Item 1 -->
+      <div class="bg-white rounded-2xl border border-[#a06e30]/20 overflow-hidden shadow-sm">
+        <button class="faq-toggle w-full p-5 text-left font-serif font-bold text-base text-[#3b2214] flex justify-between items-center hover:bg-[#fdfbf7] transition-colors" data-target="faq-1">
+          <span>Jam berapa The Hidden Swargi buka?</span>
+          <i class="faq-icon fa-solid fa-chevron-down text-sm text-[#b07d38]"></i>
+        </button>
+        <div id="faq-1" class="faq-answer px-5 text-xs sm:text-sm text-[#695f57] leading-relaxed">
+          <div class="pb-5 pt-1 border-t border-[#f4ede2]">
+            Kami buka <strong>setiap hari dari pukul 07.00 pagi hingga 00.00 malam WIB</strong>. Anda dapat menikmati sarapan kopi di pagi hari, fokus bekerja di siang hari, hingga nongkrong santai di malam hari bersama kerabat.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="bg-white rounded-2xl border border-[#a06e30]/20 overflow-hidden shadow-sm">
+        <button class="faq-toggle w-full p-5 text-left font-serif font-bold text-base text-[#3b2214] flex justify-between items-center hover:bg-[#fdfbf7] transition-colors" data-target="faq-2">
+          <span>Bagaimana dengan akses dan area parkir mobil?</span>
+          <i class="faq-icon fa-solid fa-chevron-down text-sm text-[#b07d38]"></i>
+        </button>
+        <div id="faq-2" class="faq-answer px-5 text-xs sm:text-sm text-[#695f57] leading-relaxed">
+          <div class="pb-5 pt-1 border-t border-[#f4ede2]">
+            Meskipun bangunan kafe berada di dalam gang Jl. Jageran No. 1, gang ini sangat mudah diakses dengan berjalan kaki maupun sepeda motor. Untuk pengunjung yang membawa kendaraan roda empat (mobil), <strong>tersedia lahan parkir mobil yang luas dan aman tepat di samping mulut gang</strong> dengan panduan juru parkir kami.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="bg-white rounded-2xl border border-[#a06e30]/20 overflow-hidden shadow-sm">
+        <button class="faq-toggle w-full p-5 text-left font-serif font-bold text-base text-[#3b2214] flex justify-between items-center hover:bg-[#fdfbf7] transition-colors" data-target="faq-3">
+          <span>Apakah cocok untuk bekerja atau belajar (WFC)?</span>
+          <i class="faq-icon fa-solid fa-chevron-down text-sm text-[#b07d38]"></i>
+        </button>
+        <div id="faq-3" class="faq-answer px-5 text-xs sm:text-sm text-[#695f57] leading-relaxed">
+          <div class="pb-5 pt-1 border-t border-[#f4ede2]">
+            Sangat cocok! Kami menyediakan ruang indoor ber-AC dengan koneksi Wi-Fi kencang, musik berintensitas santai, serta <strong>colokan listrik di hampir setiap meja</strong>. Tempat duduk dirancang ergonomis agar Anda tetap nyaman berlama-lama.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="bg-white rounded-2xl border border-[#a06e30]/20 overflow-hidden shadow-sm">
+        <button class="faq-toggle w-full p-5 text-left font-serif font-bold text-base text-[#3b2214] flex justify-between items-center hover:bg-[#fdfbf7] transition-colors" data-target="faq-4">
+          <span>Apakah ada menu non-kopi dan makanan berat?</span>
+          <i class="faq-icon fa-solid fa-chevron-down text-sm text-[#b07d38]"></i>
+        </button>
+        <div id="faq-4" class="faq-answer px-5 text-xs sm:text-sm text-[#695f57] leading-relaxed">
+          <div class="pb-5 pt-1 border-t border-[#f4ede2]">
+            Tentu ada. Selain aneka kopi specialty, kami menyediakan varian Zero Proof & Mocktail Segar, cokelat/matcha/red velvet (Sakya, Saveera, Jenaka), aneka pasta lezat (Rose Pasta & Spicy Tuna), camilan, hingga dessert viral kami: <strong>Poured Tiramisu</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 5 -->
+      <div class="bg-white rounded-2xl border border-[#a06e30]/20 overflow-hidden shadow-sm">
+        <button class="faq-toggle w-full p-5 text-left font-serif font-bold text-base text-[#3b2214] flex justify-between items-center hover:bg-[#fdfbf7] transition-colors" data-target="faq-5">
+          <span>Bagaimana cara memesan paket Bulk Order atau Catering Event?</span>
+          <i class="faq-icon fa-solid fa-chevron-down text-sm text-[#b07d38]"></i>
+        </button>
+        <div id="faq-5" class="faq-answer px-5 text-xs sm:text-sm text-[#695f57] leading-relaxed">
+          <div class="pb-5 pt-1 border-t border-[#f4ede2]">
+            Anda dapat langsung menghubungi tim kami melalui tombol WhatsApp yang tersedia di website (minimal pemesanan H-3). Kami menyediakan paket kopi botolan siap minum, penyewaan mesin espresso + barista profesional, hingga instalasi <em>VW Combi Bar</em> di venue Anda.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LOCATION & CONTACT SECTION -->
+  <section id="location" class="py-20 bg-[#25140b] text-[#f4ede2] border-t border-[#a06e30]/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Info Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs uppercase font-bold tracking-widest text-[#c9934e]">Lokasi & Kontak Kami</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+            Singgahi Rumah Tenang Kami di Solo
+          </h2>
+          <p class="text-white/80 text-sm leading-relaxed">
+            Menemukan kami adalah bagian dari petualangannya. Berjalan santai ke dalam gang Jl. Jageran dan temukan kedamaian kopi di The Hidden Swargi.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="text-xs sm:text-sm">
+                <strong class="text-white block font-serif">Alamat Kedai:</strong>
+                <span class="text-white/70">Jl. Jageran No.1, RT.003/RW.004, Ketelan, Kec. Banjarsari, Kota Surakarta (Solo), Jawa Tengah 57132</span>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="text-xs sm:text-sm">
+                <strong class="text-white block font-serif">Jam Operasional:</strong>
+                <span class="text-white/70">Setiap Hari: 07.00 – 00.00 WIB</span>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="text-xs sm:text-sm">
+                <strong class="text-white block font-serif">WhatsApp Reservasi:</strong>
+                <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="text-[#c9934e] hover:underline font-bold">+62 857-1282-1662</a>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div class="text-xs sm:text-sm">
+                <strong class="text-white block font-serif">Instagram Resmi:</strong>
+                <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="text-[#c9934e] hover:underline">@thehiddenswargi.coffee</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=The+Hidden+Swargi+Coffee+Roastery+Solo" target="_blank" rel="noopener" class="btn-pill-amber px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2">
+              <i class="fa-solid fa-diamond-turn-right text-sm"></i>
+              <span>Buka di Google Maps</span>
+            </a>
+            <button class="open-delivery-modal px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider border border-[#b07d38] text-white hover:bg-[#b07d38] transition-colors flex items-center space-x-2">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span>Pesan Delivery</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl overflow-hidden border-2 border-[#a06e30]/40 shadow-2xl h-[420px] bg-[#1a0e07] relative">
+            <iframe 
+              title="Google Maps The Hidden Swargi Solo"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1326462947233!2d110.817343!3d-7.560533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a1772eb4fbead%3A0xcb12ef90fdb4c447!2sJl.+Jageran+No.1%2C+Ketelan%2C+Kec.+Banjarsari%2C+Kota+Surakarta%2C+Jawa+Tengah+57132!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1a0e07] text-[#f4ede2] border-t border-[#a06e30]/30 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Main Row (Brand, Nav, Actions) -->
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 pb-8 border-b border-[#a06e30]/20 text-center lg:text-left">
+        
+        <!-- Brand & Info -->
+        <div class="flex flex-col sm:flex-row items-center space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+            <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-11 h-11 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+            <div class="text-left">
+              <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+                The Hidden Swargi
+              </span>
+              <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+                Roastery & Slowbar Solo
+              </span>
+            </div>
+          </a>
+          <span class="hidden sm:inline text-[#a06e30]/40">|</span>
+          <p class="text-xs text-white/60 font-light">
+            Jl. Jageran No. 1, Ketelan, Solo • Buka 07.00 – 00.00 WIB
+          </p>
+        </div>
+
+        <!-- Desktop Navigation (Matching Header 6 Links) -->
+        <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/80 font-medium">
+          <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+          <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+          <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+          <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+          <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+          <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+        </nav>
+
+        <!-- Action & Socials -->
+        <div class="flex items-center space-x-3">
+          <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+            <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+            <span>Pesan Online</span>
+          </button>
+          <div class="flex items-center space-x-2 text-white/75">
+            <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-xs"></i>
+            </a>
+            <a href="https://tiktok.com/@thehiddenswargi" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok text-xs"></i>
+            </a>
+            <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-3 text-center sm:text-left">
+        <p>© 2026 The Hidden Swargi. All Rights Reserved.</p>
+        <p class="font-serif italic text-white/50">A Hidden Place for Great Coffee in Solo</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CHAT BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex items-center space-x-3">
+    <!-- Tooltip -->
+    <div class="hidden sm:block bg-white text-[#3b2214] text-xs font-semibold py-2 px-3.5 rounded-full shadow-lg border border-[#a06e30]/20 whitespace-nowrap">
+      <span>Tanya menu atau reservasi? Chat kami!</span>
+    </div>
+    <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20mau%20tanya%20menu%20dan%20reservasi" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-3xl shadow-xl pulse-wa hover:scale-110 transition-transform" aria-label="WhatsApp The Hidden Swargi">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- FLOATING SCROLL TO TOP BUTTON -->
+  <button id="scroll-top-btn" class="fixed bottom-6 left-6 z-40 w-11 h-11 rounded-full bg-[#3b2214]/90 text-white flex items-center justify-center text-sm shadow-lg hover:bg-[#b07d38] transition-all opacity-0 pointer-events-none" aria-label="Kembali ke Atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- DELIVERY MODAL POPUP -->
+  <div id="delivery-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl border border-[#a06e30]/30 animate-scale-up">
+      <button class="close-delivery-modal absolute top-5 right-5 text-gray-400 hover:text-gray-700 text-xl" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 rounded-full bg-[#f4ede2] text-[#b07d38] flex items-center justify-center text-2xl mx-auto mb-3">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-[#3b2214]">Pesan dari Rumah</h3>
+        <p class="text-xs text-[#695f57] mt-1">Pilih aplikasi pesan antar favorit Anda di Surakarta:</p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="https://gofood.link/a/KD7WoRf" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-rose-400 bg-rose-50/50 hover:bg-rose-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center text-lg font-bold">
+              G
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GoFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Promo diskon & ongkir terjangkau</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-rose-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://app.grab.com/s/FJilIMoJ" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-emerald-400 bg-emerald-50/50 hover:bg-emerald-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg font-bold">
+              Gr
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GrabFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Pengiriman cepat langsung ke lokasi</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-emerald-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://spf.shopee.co.id/BUaurY4Ng" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-orange-400 bg-orange-50/50 hover:bg-orange-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-orange-600 text-white flex items-center justify-center text-lg font-bold">
+              S
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">ShopeeFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Gunakan voucher gratis ongkir Shopee</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-orange-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-gray-100 text-center">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="text-xs text-[#a06e30] font-semibold hover:underline">
+          <i class="fa-brands fa-whatsapp mr-1"></i> Pesanan partai besar? Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE MODAL POPUP -->
+  <div id="article-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl border border-[#a06e30]/30 max-h-[85vh] flex flex-col">
+      <button id="close-article-modal" class="absolute top-5 right-5 text-gray-400 hover:text-gray-700 text-xl" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <span class="text-[10px] font-bold uppercase tracking-wider text-[#a06e30] mb-2">Jurnal The Hidden Swargi</span>
+      <h3 id="article-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-[#3b2214] mb-4 pr-6"></h3>
+      
+      <div id="article-modal-body" class="overflow-y-auto text-xs sm:text-sm text-[#695f57] leading-relaxed pr-2 space-y-3 flex-1 border-t border-b border-[#eee7db] py-4 my-2"></div>
+
+      <div class="pt-4 flex justify-end">
+        <button onclick="document.getElementById('article-modal').classList.add('hidden'); document.getElementById('article-modal').classList.remove('flex'); document.body.classList.remove('overflow-hidden');" class="btn-pill-amber px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak & Lokasi - The Hidden Swargi Coffee Roastery Solo</title>
+  <meta name="description" content="Hubungi The Hidden Swargi Solo. Alamat di Jl. Jageran No. 1 Ketelan Solo, jam buka 07.00 - 00.00 WIB, nomor WhatsApp, Instagram, dan formulir pertanyaan langsung ke WA.">
+  <meta name="keywords" content="kontak the hidden swargi, alamat the hidden swargi solo, jam buka swargi solo, wa the hidden swargi, instagram thehiddenswargi.coffee">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kontak & Lokasi - The Hidden Swargi Coffee Roastery Solo">
+  <meta property="og:description" content="Informasi jam buka, alamat Google Maps, akun Instagram resmi, dan kirim pertanyaan langsung ke WhatsApp The Hidden Swargi Solo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/swargi-facade-clean.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#25140b',
+            'espresso-dark': '#1a0e07',
+            brown: '#3b2214',
+            amber: '#a06e30',
+            caramel: '#b07d38',
+            gold: '#c9934e',
+            cream: '#fdfbf7',
+            'cream-dark': '#f4ede2',
+            'warm-gray': '#695f57'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            editorial: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#fdfbf7] text-[#2d2621] antialiased selection:bg-[#a06e30] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <aside aria-label="Pengumuman" class="bg-[#25140b] text-[#f4ede2] text-xs py-2 px-4 border-b border-[#a06e30]/30 hidden sm:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center tracking-wide">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Buka Setiap Hari:</strong> 07.00 – 00.00 WIB • Jl. Jageran No. 1, Ketelan, Banjarsari, Solo</span>
+      </div>
+      <div class="flex items-center space-x-6 text-xs">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="hover:text-[#c9934e] transition-colors"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> +62 857-1282-1662</a>
+        <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="hover:text-[#c9934e] transition-colors"><i class="fa-brands fa-instagram mr-1 text-pink-400"></i> @thehiddenswargi.coffee</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- HEADER & NAVBAR -->
+  <header id="navbar" class="relative w-full z-40 py-4 bg-[#25140b] border-b border-[#a06e30]/20 shadow-md">
+    <div id="nav-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+        <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-10 h-10 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+        <div class="text-left">
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+            The Hidden Swargi
+          </span>
+          <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+            Roastery & Slowbar Solo
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-white/90">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+        <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+        <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+        <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+        <a href="contact.html" class="text-[#c9934e] font-bold border-b-2 border-[#c9934e] pb-0.5">Kontak</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+          <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+          <span>Pesan Online</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-[#c9934e] p-2 focus:outline-none" aria-label="Buka Menu">
+        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OUT DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-[#25140b]/98 text-white transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#a06e30]/30">
+        <a href="index.html" class="flex items-center space-x-3">
+          <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-9 h-9 rounded-full object-cover border border-[#c9934e]/50">
+          <span class="font-serif text-xl font-bold">The Hidden Swargi</span>
+        </a>
+        <button id="close-mobile-menu" class="text-white hover:text-[#c9934e] text-2xl" aria-label="Tutup Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col space-y-4 pt-8 text-lg font-serif">
+        <a href="index.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Beranda</a>
+        <a href="menu.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Daftar Menu</a>
+        <a href="space.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Suasana & Ruang</a>
+        <a href="bulk-order.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Paket Bulk Order & Catering</a>
+        <a href="articles.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Artikel & Jurnal</a>
+        <a href="feedback.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kritik & Saran</a>
+        <a href="contact.html" class="mobile-nav-link text-[#c9934e] font-bold py-1">Kontak & Lokasi</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3 pt-6 border-t border-[#a06e30]/30">
+      <button class="open-delivery-modal w-full py-3 rounded-full text-center font-semibold text-sm bg-white/10 hover:bg-white/20 transition-all flex items-center justify-center space-x-2">
+        <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+        <span>Pesan via GoFood / Grab / Shopee</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE HERO BANNER -->
+  <section class="bg-pattern-coffee text-white py-16 relative overflow-hidden">
+    <div class="absolute inset-0 hero-vignette pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex justify-center items-center space-x-2 text-xs text-white/60 mb-4 font-medium">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <span>/</span>
+        <span class="text-[#c9934e]">Kontak & Lokasi</span>
+      </nav>
+
+      <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-2">
+        Get in Touch & Visit Our Sanctuary
+      </span>
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-4 leading-tight">
+        Hubungi & Kunjungi <br class="hidden sm:inline">The Hidden Swargi
+      </h1>
+      <p class="text-white/80 text-sm sm:text-base max-w-2xl mx-auto font-light leading-relaxed">
+        Punya pertanyaan seputar ketersediaan meja, konsultasi beans roastery, atau ingin memesan paket catering event? Kami selalu siap menyambut Anda.
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTACT CONTENT (2 COLUMNS) -->
+  <main class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-1">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      
+      <!-- LEFT COLUMN: Contact Details & Info Cards -->
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Informasi Operasional</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#3b2214] mt-1 mb-3">
+            Kanal Komunikasi & Kedai
+          </h2>
+          <p class="text-xs sm:text-sm text-[#695f57] leading-relaxed">
+            Kedai kami terletak tenang di dalam gang Jl. Jageran, namun sangat mudah dijangkau dari pusat Kota Surakarta.
+          </p>
+        </div>
+
+        <!-- Info Card: Jam Buka & Status -->
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm hover:border-[#b07d38] transition-colors">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif font-bold text-base text-[#3b2214]">Jam Buka & Operasional</h3>
+                <span class="inline-flex items-center space-x-1.5 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span>Buka Hari Ini</span>
+                </span>
+              </div>
+              <p class="text-xs text-[#695f57] mt-1">
+                <strong>Senin – Minggu:</strong> 07.00 – 00.00 WIB
+              </p>
+              <p class="text-[11px] text-[#695f57]/80 mt-1">
+                *Dapur makanan berat beroperasi sampai pukul 23.00 WIB.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Card: WhatsApp Admin -->
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm hover:border-[#b07d38] transition-colors">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#25D366]/10 text-[#25D366] flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-serif font-bold text-base text-[#3b2214]">WhatsApp Layanan Pelanggan</h3>
+              <p class="text-xs text-[#695f57] mt-1">
+                Respons cepat untuk reservasi meja, tanya stok beans, atau event catering.
+              </p>
+              <div class="mt-3">
+                <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="inline-flex items-center space-x-2 text-xs font-bold text-white bg-[#25D366] hover:bg-[#20ba59] px-4 py-2 rounded-full transition-colors shadow-sm">
+                  <i class="fa-brands fa-whatsapp text-sm"></i>
+                  <span>Chat +62 857-1282-1662</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Card: Instagram Resmi -->
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm hover:border-[#b07d38] transition-colors">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center text-xl shrink-0 shadow-sm">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-serif font-bold text-base text-[#3b2214]">Instagram Resmi</h3>
+              <p class="text-xs text-[#695f57] mt-1">
+                Lihat update menu mingguan, event musik, suasana kedai, dan tag foto Anda.
+              </p>
+              <div class="mt-3">
+                <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="inline-flex items-center space-x-2 text-xs font-bold text-[#3b2214] bg-[#f4ede2] hover:bg-[#b07d38] hover:text-white px-4 py-2 rounded-full transition-all border border-[#a06e30]/30">
+                  <i class="fa-brands fa-instagram"></i>
+                  <span>@thehiddenswargi.coffee</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Card: Alamat & Akses Kendaraan -->
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm hover:border-[#b07d38] transition-colors">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-serif font-bold text-base text-[#3b2214]">Alamat Fisik</h3>
+              <p class="text-xs text-[#3b2214] font-medium mt-1 leading-relaxed">
+                Jl. Jageran No.1, RT.003/RW.004, Ketelan, Kec. Banjarsari, Kota Surakarta (Solo), Jawa Tengah 57132
+              </p>
+              <div class="mt-3 p-3 rounded-2xl bg-[#f4ede2] border border-[#a06e30]/20 text-[11px] text-[#695f57] space-y-1">
+                <p><strong>🚗 Mobil:</strong> Tersedia lahan parkir mobil yang luas di samping mulut gang Jl. Jageran.</p>
+                <p><strong>🛵 Motor:</strong> Dapat parkir langsung di halaman depan kedai.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: Direct WhatsApp Message Form -->
+      <div class="lg:col-span-7">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#a06e30]/30 shadow-xl relative overflow-hidden">
+          
+          <div class="mb-8">
+            <div class="inline-flex items-center space-x-2 text-[#a06e30] text-xs uppercase font-bold tracking-widest mb-1">
+              <span class="w-5 h-[2px] bg-[#a06e30]"></span>
+              <span>Formulir Pesan Cepat</span>
+            </div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#3b2214]">
+              Kirim Pertanyaan Langsung ke WhatsApp
+            </h2>
+            <p class="text-xs sm:text-sm text-[#695f57] mt-2 leading-relaxed">
+              Ketik pertanyaan atau kebutuhan Anda di bawah ini. Ketika Anda menekan tombol kirim, format pesan akan tersusun otomatis dan langsung terhubung ke nomor WhatsApp admin kami tanpa perlu mengetik ulang dari awal.
+            </p>
+          </div>
+
+          <form id="contact-wa-form" class="space-y-5">
+            
+            <!-- Nama & No WhatsApp -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="sender-name" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+                  Nama Anda <span class="text-rose-500">*</span>
+                </label>
+                <div class="relative">
+                  <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-[#a06e30]">
+                    <i class="fa-regular fa-user"></i>
+                  </span>
+                  <input 
+                    type="text" 
+                    id="sender-name" 
+                    required 
+                    placeholder="Contoh: Budi Santoso" 
+                    class="w-full pl-10 pr-4 py-3 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38] focus:ring-2 focus:ring-[#b07d38]/20 transition-all text-[#3b2214]"
+                  >
+                </div>
+              </div>
+
+              <div>
+                <label for="sender-phone" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+                  Nomor WhatsApp Anda <span class="text-rose-500">*</span>
+                </label>
+                <div class="relative">
+                  <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-[#a06e30]">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                  </span>
+                  <input 
+                    type="tel" 
+                    id="sender-phone" 
+                    required 
+                    placeholder="Contoh: 081234567890" 
+                    class="w-full pl-10 pr-4 py-3 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38] focus:ring-2 focus:ring-[#b07d38]/20 transition-all text-[#3b2214]"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Topik Pertanyaan -->
+            <div>
+              <label for="sender-topic" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+                Topik Kebutuhan <span class="text-rose-500">*</span>
+              </label>
+              <div class="relative">
+                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-[#a06e30]">
+                  <i class="fa-solid fa-list-check"></i>
+                </span>
+                <select 
+                  id="sender-topic" 
+                  required 
+                  class="w-full pl-10 pr-10 py-3 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38] focus:ring-2 focus:ring-[#b07d38]/20 transition-all text-[#3b2214] appearance-none"
+                >
+                  <option value="Pertanyaan Umum Seputar Kedai">Pertanyaan Umum Seputar Kedai</option>
+                  <option value="Reservasi Meja / Nongkrong Rombongan">Reservasi Meja / Rombongan</option>
+                  <option value="Tanya Menu & Pembelian Biji Kopi Roastery">Tanya Menu & Biji Kopi (Beans)</option>
+                  <option value="Paket Bulk Order Botolan / Event Catering">Paket Bulk Order / Event Catering</option>
+                  <option value="Sewa Space untuk Pemotretan / Shooting">Sewa Space untuk Pemotretan / Shooting</option>
+                  <option value="Kritik, Saran & Masukan Rasa">Kritik, Saran & Masukan Rasa</option>
+                </select>
+                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-[#a06e30]">
+                  <i class="fa-solid fa-chevron-down text-xs"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- Pesan / Pertanyaan -->
+            <div>
+              <label for="sender-message" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+                Isi Pertanyaan / Pesan <span class="text-rose-500">*</span>
+              </label>
+              <textarea 
+                id="sender-message" 
+                rows="5" 
+                required 
+                placeholder="Tuliskan detail pertanyaan Anda di sini... (misal: Apakah bisa pesan tempat untuk 8 orang besok sore jam 16.00 WIB?)" 
+                class="w-full p-4 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38] focus:ring-2 focus:ring-[#b07d38]/20 transition-all text-[#3b2214] leading-relaxed resize-none"
+              ></textarea>
+            </div>
+
+            <!-- Preview Format WhatsApp -->
+            <div class="p-4 rounded-2xl bg-[#f4ede2]/60 border border-[#a06e30]/20 text-[11px] text-[#695f57] flex items-center space-x-2">
+              <i class="fa-solid fa-circle-info text-[#b07d38] text-base shrink-0"></i>
+              <span>Pesan akan otomatis dialihkan ke nomor WhatsApp resmi <strong>+62 857-1282-1662</strong> dengan format rapi.</span>
+            </div>
+
+            <!-- Tombol Kirim -->
+            <button 
+              type="submit" 
+              class="w-full py-4 rounded-full text-sm font-bold text-white bg-[#25D366] hover:bg-[#20ba59] transition-all shadow-lg hover:shadow-xl flex items-center justify-center space-x-3 group"
+            >
+              <i class="fa-brands fa-whatsapp text-xl group-hover:scale-110 transition-transform"></i>
+              <span>Kirim Pertanyaan ke WhatsApp Admin</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- GOOGLE MAPS EMBED & NAVIGATION SECTION -->
+  <section class="py-16 bg-[#f4ede2] border-t border-[#a06e30]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Panduan Navigasi</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-1 mb-3">
+          Peta Lokasi Google Maps
+        </h2>
+        <p class="text-xs sm:text-sm text-[#695f57]">
+          Klik peta di bawah untuk memperbesar atau menavigasikan rute secara langsung menggunakan smartphone Anda.
+        </p>
+      </div>
+
+      <!-- Map Container -->
+      <div class="rounded-3xl overflow-hidden border-2 border-[#a06e30]/40 shadow-xl h-[450px] bg-[#1a0e07] relative">
+        <iframe 
+          title="Google Maps The Hidden Swargi Ketelan Solo"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1326462947233!2d110.817343!3d-7.560533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a1772eb4fbead%3A0xcb12ef90fdb4c447!2sJl.+Jageran+No.1%2C+Ketelan%2C+Kec.+Banjarsari%2C+Kota+Surakarta%2C+Jawa+Tengah+57132!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <!-- Action Overlay Button -->
+        <div class="absolute bottom-6 right-6">
+          <a 
+            href="https://maps.google.com/?q=The+Hidden+Swargi+Coffee+Roastery+Solo" 
+            target="_blank" 
+            rel="noopener" 
+            class="btn-pill-amber px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2 shadow-2xl backdrop-blur-md"
+          >
+            <i class="fa-solid fa-diamond-turn-right text-sm"></i>
+            <span>Buka Petunjuk Arah di Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1a0e07] text-[#f4ede2] border-t border-[#a06e30]/30 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Main Row (Brand, Nav, Actions) -->
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 pb-8 border-b border-[#a06e30]/20 text-center lg:text-left">
+        
+        <!-- Brand & Info -->
+        <div class="flex flex-col sm:flex-row items-center space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+            <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-11 h-11 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+            <div class="text-left">
+              <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+                The Hidden Swargi
+              </span>
+              <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+                Roastery & Slowbar Solo
+              </span>
+            </div>
+          </a>
+          <span class="hidden sm:inline text-[#a06e30]/40">|</span>
+          <p class="text-xs text-white/60 font-light">
+            Jl. Jageran No. 1, Ketelan, Solo • Buka 07.00 – 00.00 WIB
+          </p>
+        </div>
+
+        <!-- Desktop Navigation (Matching Header 6 Links) -->
+        <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/80 font-medium">
+          <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+          <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+          <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+          <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+          <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+          <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+        </nav>
+
+        <!-- Action & Socials -->
+        <div class="flex items-center space-x-3">
+          <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+            <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+            <span>Pesan Online</span>
+          </button>
+          <div class="flex items-center space-x-2 text-white/75">
+            <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-xs"></i>
+            </a>
+            <a href="https://tiktok.com/@thehiddenswargi" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok text-xs"></i>
+            </a>
+            <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-3 text-center sm:text-left">
+        <p>© 2026 The Hidden Swargi. All Rights Reserved.</p>
+        <p class="font-serif italic text-white/50">A Hidden Place for Great Coffee in Solo</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CHAT BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex items-center space-x-3">
+    <div class="hidden sm:block bg-white text-[#3b2214] text-xs font-semibold py-2 px-3.5 rounded-full shadow-lg border border-[#a06e30]/20 whitespace-nowrap">
+      <span>Tanya menu atau reservasi? Chat kami!</span>
+    </div>
+    <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20mau%20tanya%20menu%20dan%20reservasi" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-3xl shadow-xl pulse-wa hover:scale-110 transition-transform" aria-label="WhatsApp The Hidden Swargi">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- DELIVERY MODAL POPUP -->
+  <div id="delivery-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl border border-[#a06e30]/30">
+      <button class="close-delivery-modal absolute top-5 right-5 text-gray-400 hover:text-gray-700 text-xl" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 rounded-full bg-[#f4ede2] text-[#b07d38] flex items-center justify-center text-2xl mx-auto mb-3">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-[#3b2214]">Pesan dari Rumah</h3>
+        <p class="text-xs text-[#695f57] mt-1">Pilih aplikasi pesan antar favorit Anda di Surakarta:</p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="https://gofood.link/a/KD7WoRf" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-rose-400 bg-rose-50/50 hover:bg-rose-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/gofood-logo.jpg" alt="Logo GoFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-rose-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GoFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Promo diskon & ongkir terjangkau</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-rose-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://app.grab.com/s/FJilIMoJ" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-emerald-400 bg-emerald-50/50 hover:bg-emerald-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/grabfood-logo.jpg" alt="Logo GrabFood" class="w-11 h-11 rounded-xl object-contain bg-white p-0.5 border border-emerald-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GrabFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Pengiriman cepat langsung ke lokasi</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-emerald-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://spf.shopee.co.id/BUaurY4Ng" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-orange-400 bg-orange-50/50 hover:bg-orange-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/shopeefood-logo.jpg" alt="Logo ShopeeFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-orange-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">ShopeeFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Gunakan voucher gratis ongkir Shopee</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-orange-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-gray-100 text-center">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="text-xs text-[#a06e30] font-semibold hover:underline">
+          <i class="fa-brands fa-whatsapp mr-1"></i> Pesanan jumlah besar? Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript & Direct WhatsApp Form Submission -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const contactForm = document.getElementById('contact-wa-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('sender-name').value.trim();
+          const phone = document.getElementById('sender-phone').value.trim();
+          const topic = document.getElementById('sender-topic').value;
+          const message = document.getElementById('sender-message').value.trim();
+
+          // Build clean structured WhatsApp text message
+          const waMessage = 
+`Halo The Hidden Swargi,
+Saya ingin menanyakan informasi berikut:
+
+*Nama:* ${name}
+*No. Kontak:* ${phone}
+*Topik Kebutuhan:* ${topic}
+
+*Isi Pesan / Pertanyaan:*
+"${message}"
+
+Mohon informasinya ya, terima kasih!`;
+
+          // Direct WhatsApp URL
+          const waUrl = `https://wa.me/6285712821662?text=${encodeURIComponent(waMessage)}`;
+
+          // Open in new tab
+          window.open(waUrl, '_blank');
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulk Order & Event Coffee Catering - The Hidden Swargi Solo</title>
+  <meta name="description" content="Paket bulk order kopi botolan 250ml, barista rental, mesin espresso, dan VW Combi mobile bar untuk pernikahan, meeting kantor, dan event di Solo Raya.">
+  <meta name="keywords" content="bulk order kopi solo, coffee catering pernikahan solo, sewa vw combi coffee solo, kopi botolan event solo, barista rental solo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bulk Order & Event Coffee Catering - The Hidden Swargi Solo">
+  <meta property="og:description" content="Hitung estimasi biaya pesanan botolan dan mobile coffee bar secara instan dengan kalkulator interaktif kami.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/swargi-facade-clean.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#25140b',
+            'espresso-dark': '#1a0e07',
+            brown: '#3b2214',
+            amber: '#a06e30',
+            caramel: '#b07d38',
+            gold: '#c9934e',
+            cream: '#fdfbf7',
+            'cream-dark': '#f4ede2',
+            'warm-gray': '#695f57'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            editorial: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#fdfbf7] text-[#2d2621] antialiased selection:bg-[#a06e30] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <aside aria-label="Pengumuman" class="bg-[#25140b] text-[#f4ede2] text-xs py-2 px-4 border-b border-[#a06e30]/30 hidden sm:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center tracking-wide">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Layanan Catering Event:</strong> Minimal 100 Pcs • Free Ongkir Area Solo • Pemesanan Minimal H-3</span>
+      </div>
+      <div class="flex items-center space-x-6 text-xs">
+        <a href="#calculator" class="hover:text-[#c9934e] transition-colors"><i class="fa-solid fa-calculator mr-1 text-[#c9934e]"></i> Kalkulator Biaya Event</a>
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="hover:text-[#c9934e] transition-colors"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> Konsultasi Cepat</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- HEADER & NAVBAR -->
+  <header id="navbar" class="relative w-full z-40 py-4 bg-[#25140b] border-b border-[#a06e30]/20 shadow-md">
+    <div id="nav-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+        <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-10 h-10 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+        <div class="text-left">
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+            The Hidden Swargi
+          </span>
+          <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+            Roastery & Slowbar Solo
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-white/90">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+        <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+        <a href="bulk-order.html" class="text-[#c9934e] font-bold border-b-2 border-[#c9934e] pb-0.5">Paket Event</a>
+        <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+        <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <a href="#calculator" class="px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+          <i class="fa-solid fa-calculator text-[#c9934e]"></i>
+          <span>Hitung Biaya</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-[#c9934e] p-2 focus:outline-none" aria-label="Buka Menu">
+        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OUT DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-[#25140b]/98 text-white transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#a06e30]/30">
+        <a href="index.html" class="flex items-center space-x-3">
+          <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-9 h-9 rounded-full object-cover border border-[#c9934e]/50">
+          <span class="font-serif text-xl font-bold">The Hidden Swargi</span>
+        </a>
+        <button id="close-mobile-menu" class="text-white hover:text-[#c9934e] text-2xl" aria-label="Tutup Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col space-y-4 pt-8 text-lg font-serif">
+        <a href="index.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Beranda</a>
+        <a href="menu.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Daftar Menu</a>
+        <a href="space.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Suasana & Ruang</a>
+        <a href="bulk-order.html" class="mobile-nav-link text-[#c9934e] font-bold py-1">Paket Bulk Order & Catering</a>
+        <a href="articles.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Artikel & Jurnal</a>
+        <a href="feedback.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kritik & Saran</a>
+        <a href="contact.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kontak & Lokasi</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3 pt-6 border-t border-[#a06e30]/30">
+      <a href="#calculator" class="w-full py-3 rounded-full text-center font-semibold text-sm bg-white/10 hover:bg-white/20 transition-all flex items-center justify-center space-x-2">
+        <i class="fa-solid fa-calculator text-[#c9934e]"></i>
+        <span>Kalkulator Estimasi Biaya</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO BANNER -->
+  <section class="bg-pattern-coffee text-white pt-16 pb-20 relative overflow-hidden">
+    <div class="absolute inset-0 hero-vignette pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex justify-center items-center space-x-2 text-xs text-white/60 mb-4 font-medium">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <span>/</span>
+        <span class="text-[#c9934e]">Paket Event & Catering</span>
+      </nav>
+
+      <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-2">
+        Celebrate Your Special Moments with Great Coffee
+      </span>
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5 leading-tight">
+        Bulk Order & Mobile <br class="hidden sm:inline">Coffee Bar Catering
+      </h1>
+      <p class="text-white/80 text-sm sm:text-base max-w-2xl mx-auto font-light leading-relaxed">
+        Hadirkan kenikmatan kopi khas The Hidden Swargi di pernikahan, meeting kantor, gathering komunitas, maupun pesta ulang tahun Anda di Solo Raya.
+      </p>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#calculator" class="btn-pill-amber px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2 shadow-xl">
+          <i class="fa-solid fa-calculator"></i>
+          <span>Kalkulator Estimasi Biaya</span>
+        </a>
+        <a href="#packages" class="btn-pill-cream px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center space-x-2">
+          <span>Lihat Paket Minuman</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EVENT TYPES HIGHLIGHT -->
+  <section class="py-16 bg-[#f4ede2] border-y border-[#a06e30]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm text-center">
+          <div class="w-14 h-14 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-ring"></i>
+          </div>
+          <h3 class="font-serif font-bold text-base text-[#3b2214]">Wedding & Engagement</h3>
+          <p class="text-xs text-[#695f57] mt-2 leading-relaxed">
+            Booth kopi estetik dengan VW Combi bar yang menjadi daya tarik foto dan kepuasan tamu resepsi.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm text-center">
+          <div class="w-14 h-14 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-building-user"></i>
+          </div>
+          <h3 class="font-serif font-bold text-base text-[#3b2214]">Corporate & Meeting</h3>
+          <p class="text-xs text-[#695f57] mt-2 leading-relaxed">
+            Paket botolan siap minum untuk coffee break rapat direksi, seminar, maupun workshop kantor.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm text-center">
+          <div class="w-14 h-14 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-cake-candles"></i>
+          </div>
+          <h3 class="font-serif font-bold text-base text-[#3b2214]">Birthday & Private Party</h3>
+          <p class="text-xs text-[#695f57] mt-2 leading-relaxed">
+            Kombinasi kopi susu gula aren dan mocktail segar zero-proof yang ramah dinikmati seluruh usia.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm text-center">
+          <div class="w-14 h-14 rounded-2xl bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h3 class="font-serif font-bold text-base text-[#3b2214]">Community Gathering</h3>
+          <p class="text-xs text-[#695f57] mt-2 leading-relaxed">
+            Layanan live barista slow bar yang menyajikan pengalaman seduh manual interaktif bagi komunitas.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTLED DRINK FLAVOR PACKAGES -->
+  <section id="packages" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Varian Rasa Botolan 250ml</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-2 mb-4">
+        Pilihan Rasa Kopi & Minuman Bulk
+      </h2>
+      <p class="text-[#695f57] text-xs sm:text-sm">
+        Disajikan dalam kemasan botol higienis 250ml siap minum. Tahan hingga 5 hari di dalam lemari pendingin (chiller).
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- Variant 1: Samanta -->
+      <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-all">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-[#c9934e] text-white text-[10px] font-bold uppercase tracking-wider mb-4 shadow">
+            ⭐ #1 Best Seller
+          </span>
+          <div class="w-16 h-16 rounded-2xl bg-[#f4ede2] text-[#b07d38] flex items-center justify-center text-3xl mb-4">
+            <i class="fa-solid fa-bottle-droplet"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-1">Samanta</h3>
+          <span class="text-xs font-semibold text-[#a06e30] block mb-3">Kopi Susu Creamy Gula Aren</span>
+          <p class="text-xs text-[#695f57] leading-relaxed mb-6">
+            Espresso house blend khas Swargi dipadu susu sapi segar dan sirup gula aren murni. Cita rasa gurih, manis legit, dan sangat disukai banyak orang.
+          </p>
+        </div>
+        <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+          <span class="font-serif font-bold text-lg text-[#3b2214]">Rp 20.000 <span class="text-xs font-normal text-gray-500">/ btl</span></span>
+          <span class="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2.5 py-1 rounded-full">Favorit Event</span>
+        </div>
+      </div>
+
+      <!-- Variant 2: Caraka -->
+      <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-all">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-[#3b2214] text-white text-[10px] font-bold uppercase tracking-wider mb-4 shadow">
+            Bold Coffee
+          </span>
+          <div class="w-16 h-16 rounded-2xl bg-[#f4ede2] text-[#3b2214] flex items-center justify-center text-3xl mb-4">
+            <i class="fa-solid fa-mug-hot"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-1">Caraka</h3>
+          <span class="text-xs font-semibold text-[#a06e30] block mb-3">Kopi Susu Bold Espresso</span>
+          <p class="text-xs text-[#695f57] leading-relaxed mb-6">
+            Karakter espresso yang lebih pekat dengan rasa pahit cokelat yang tegas, manis rendah (*less sweet*). Pilihan tepat untuk penikmat kopi sejati.
+          </p>
+        </div>
+        <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+          <span class="font-serif font-bold text-lg text-[#3b2214]">Rp 20.000 <span class="text-xs font-normal text-gray-500">/ btl</span></span>
+          <span class="text-[10px] text-amber-700 font-bold bg-amber-50 px-2.5 py-1 rounded-full">Less Sweet</span>
+        </div>
+      </div>
+
+      <!-- Variant 3: Dahayu -->
+      <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-all">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-wider mb-4 shadow">
+            Artisan Tea Latte
+          </span>
+          <div class="w-16 h-16 rounded-2xl bg-[#f4ede2] text-emerald-700 flex items-center justify-center text-3xl mb-4">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-1">Dahayu</h3>
+          <span class="text-xs font-semibold text-emerald-700 block mb-3">Earl Grey Milk Tea</span>
+          <p class="text-xs text-[#695f57] leading-relaxed mb-6">
+            Seduhan teh hitam beraroma minyak bergamot harum dipadu susu segar lembut. Memberikan nuansa elegan dan aroma menenangkan di pesta Anda.
+          </p>
+        </div>
+        <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+          <span class="font-serif font-bold text-lg text-[#3b2214]">Rp 20.000 <span class="text-xs font-normal text-gray-500">/ btl</span></span>
+          <span class="text-[10px] text-emerald-700 font-bold bg-emerald-50 px-2.5 py-1 rounded-full">Aromatik</span>
+        </div>
+      </div>
+
+      <!-- Variant 4: Kastara -->
+      <div class="bg-white rounded-3xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between hover:-translate-y-1.5 transition-all">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-rose-700 text-white text-[10px] font-bold uppercase tracking-wider mb-4 shadow">
+            Non-Coffee Favorit
+          </span>
+          <div class="w-16 h-16 rounded-2xl bg-[#f4ede2] text-amber-900 flex items-center justify-center text-3xl mb-4">
+            <i class="fa-solid fa-cookie-bite"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-1">Kastara</h3>
+          <span class="text-xs font-semibold text-amber-900 block mb-3">Dark Cocoa Artisan Milk</span>
+          <p class="text-xs text-[#695f57] leading-relaxed mb-6">
+            Bubuk cokelat pekat murni dari perkebunan kakao lokal dipadu susu creamy. Varian non-kafein yang sangat diminati tamu anak-anak dan keluarga.
+          </p>
+        </div>
+        <div class="pt-4 border-t border-[#f4ede2] flex items-center justify-between">
+          <span class="font-serif font-bold text-lg text-[#3b2214]">Rp 20.000 <span class="text-xs font-normal text-gray-500">/ btl</span></span>
+          <span class="text-[10px] text-rose-700 font-bold bg-rose-50 px-2.5 py-1 rounded-full">Kids Friendly</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ADD-ON SERVICES SECTION -->
+  <section class="py-16 bg-[#25140b] text-[#f4ede2]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#c9934e]">Fasilitas Tambahan</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1 mb-3">
+          Opsi Layanan & Perlengkapan Event
+        </h2>
+        <p class="text-xs sm:text-sm text-white/70">
+          Tingkatkan kemeriahan acara dengan kehadiran barista profesional, mesin espresso komersial, atau mobil klasik VW Combi Bar.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Addon 1: Barista Staffing -->
+        <div class="bg-white/5 border border-[#a06e30]/30 rounded-3xl p-6 text-center hover:border-[#c9934e] transition-colors">
+          <div class="w-14 h-14 rounded-2xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-white mb-1">Barista Staffing</h3>
+          <span class="text-xs text-[#c9934e] font-semibold block mb-3">Rp 500.000 / 6 Jam</span>
+          <p class="text-xs text-white/70 leading-relaxed mb-4">
+            Staf barista ramah dan berpengalaman dari Swargi siap melayani tamu undangan dengan seragam rapi dan keramahan khas Solo.
+          </p>
+          <span class="text-[11px] text-white/50 block">Termasuk: Setup booth, serving cup, dan kebersihan bar.</span>
+        </div>
+
+        <!-- Addon 2: Espresso Machine Rental -->
+        <div class="bg-white/5 border border-[#a06e30]/30 rounded-3xl p-6 text-center hover:border-[#c9934e] transition-colors">
+          <div class="w-14 h-14 rounded-2xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-white mb-1">Mesin Espresso Komersial</h3>
+          <span class="text-xs text-[#c9934e] font-semibold block mb-3">Rp 1.000.000 / Event</span>
+          <p class="text-xs text-white/70 leading-relaxed mb-4">
+            Sewa mesin espresso komersial 2-group + coffee grinder profesional untuk menyajikan espresso, cappuccino, dan latte panas secara live di venue.
+          </p>
+          <span class="text-[11px] text-white/50 block">Termasuk: Grinder, tamper, milk pitcher, dan instalasi air.</span>
+        </div>
+
+        <!-- Addon 3: VW Combi Mobile Bar -->
+        <div class="bg-white/5 border border-[#a06e30]/30 rounded-3xl p-6 text-center hover:border-[#c9934e] transition-colors">
+          <div class="w-14 h-14 rounded-2xl bg-[#a06e30]/20 text-[#c9934e] flex items-center justify-center text-2xl mx-auto mb-4">
+            <i class="fa-solid fa-van-shuttle"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-white mb-1">VW Combi Classic Mobile Bar</h3>
+          <span class="text-xs text-[#c9934e] font-semibold block mb-3">Rp 500.000 / Event</span>
+          <p class="text-xs text-white/70 leading-relaxed mb-4">
+            Mobil antik VW Combi yang disulap menjadi coffee bar vintage estetik. Sangat cocok sebagai spot foto menarik pada resepsi outdoor/semi-outdoor.
+          </p>
+          <span class="text-[11px] text-white/50 block">Termasuk: Dekorasi lampu gantung warm white & papan signage.</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ✨ INTERACTIVE EVENT COST ESTIMATOR (KALKULATOR BIAYA) -->
+  <section id="calculator" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl border-2 border-[#a06e30]/30 shadow-2xl p-6 sm:p-12 relative overflow-hidden">
+      
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Simulasi Anggaran Instan</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#3b2214] mt-1 mb-2">
+          Kalkulator Estimasi Biaya Event
+        </h2>
+        <p class="text-xs sm:text-sm text-[#695f57]">
+          Sesuaikan jumlah botol dan pilihan layanan di bawah ini. Total biaya dan rincian pemesanan akan terhitung secara otomatis.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        
+        <!-- Controls Column -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- Slider Jumlah Botol -->
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label for="bottle-qty-slider" class="text-xs font-bold uppercase tracking-wider text-[#3b2214]">
+                Jumlah Botol Kopi (Minimal 100 Pcs):
+              </label>
+              <span id="bottle-qty-display" class="font-serif text-xl font-bold text-[#b07d38]">
+                100 Botol
+              </span>
+            </div>
+            <input 
+              type="range" 
+              id="bottle-qty-slider" 
+              min="100" 
+              max="1000" 
+              step="50" 
+              value="100" 
+              class="w-full h-2.5 bg-[#f4ede2] rounded-lg appearance-none cursor-pointer accent-[#b07d38]"
+            >
+            <div class="flex justify-between text-[11px] text-gray-400 mt-1">
+              <span>100 pcs (Min)</span>
+              <span>250 pcs</span>
+              <span>500 pcs</span>
+              <span>1000 pcs</span>
+            </div>
+          </div>
+
+          <!-- Opsi Add-on Checkbox -->
+          <div class="pt-4 border-t border-[#f4ede2]">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#3b2214] mb-3">
+              Pilihan Layanan Tambahan (Add-On):
+            </h3>
+
+            <div class="space-y-3">
+              <label class="flex items-center justify-between p-3.5 rounded-2xl border border-[#a06e30]/20 hover:border-[#b07d38] cursor-pointer transition-colors bg-[#fdfbf7]">
+                <div class="flex items-center space-x-3">
+                  <input type="checkbox" id="addon-barista" class="w-4 h-4 accent-[#b07d38] rounded">
+                  <div>
+                    <span class="font-bold text-xs text-[#3b2214] block">Sewa Barista Staffing (6 Jam)</span>
+                    <span class="text-[11px] text-gray-500">1-2 orang barista profesional Swargi melayani tamu</span>
+                  </div>
+                </div>
+                <span class="font-serif font-bold text-xs text-[#a06e30]">+ Rp 500.000</span>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-2xl border border-[#a06e30]/20 hover:border-[#b07d38] cursor-pointer transition-colors bg-[#fdfbf7]">
+                <div class="flex items-center space-x-3">
+                  <input type="checkbox" id="addon-machine" class="w-4 h-4 accent-[#b07d38] rounded">
+                  <div>
+                    <span class="font-bold text-xs text-[#3b2214] block">Sewa Mesin Espresso Komersial</span>
+                    <span class="text-[11px] text-gray-500">Mesin 2-group + grinder untuk seduhan kopi panas live</span>
+                  </div>
+                </div>
+                <span class="font-serif font-bold text-xs text-[#a06e30]">+ Rp 1.000.000</span>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-2xl border border-[#a06e30]/20 hover:border-[#b07d38] cursor-pointer transition-colors bg-[#fdfbf7]">
+                <div class="flex items-center space-x-3">
+                  <input type="checkbox" id="addon-vw" class="w-4 h-4 accent-[#b07d38] rounded">
+                  <div>
+                    <span class="font-bold text-xs text-[#3b2214] block">Sewa VW Combi Mobile Bar</span>
+                    <span class="text-[11px] text-gray-500">Mobil antik VW Combi dekorasi vintage photogenic</span>
+                  </div>
+                </div>
+                <span class="font-serif font-bold text-xs text-[#a06e30]">+ Rp 500.000</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Data Pemesan Singkat -->
+          <div class="pt-4 border-t border-[#f4ede2] space-y-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#3b2214] mb-2">
+              Informasi Acara Anda:
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input type="text" id="event-name" placeholder="Nama Anda / Instansi *" required class="p-3 text-xs rounded-xl border border-[#a06e30]/30 bg-[#fdfbf7] focus:outline-none focus:border-[#b07d38]">
+              <input type="text" id="event-date" placeholder="Tanggal Rencana Acara *" required class="p-3 text-xs rounded-xl border border-[#a06e30]/30 bg-[#fdfbf7] focus:outline-none focus:border-[#b07d38]">
+            </div>
+            <input type="text" id="event-location" placeholder="Lokasi / Venue Acara (misal: Hotel Solo / Rumah)" class="w-full p-3 text-xs rounded-xl border border-[#a06e30]/30 bg-[#fdfbf7] focus:outline-none focus:border-[#b07d38]">
+          </div>
+
+        </div>
+
+        <!-- Summary & WhatsApp Action Column -->
+        <div class="lg:col-span-5 flex flex-col justify-between bg-[#f4ede2] rounded-3xl p-6 sm:p-8 border border-[#a06e30]/30">
+          <div>
+            <span class="text-[10px] uppercase font-bold text-[#a06e30] tracking-wider block mb-1">Rincian Perhitungan</span>
+            <h3 class="font-serif text-2xl font-bold text-[#3b2214] mb-4">Estimasi Biaya</h3>
+
+            <div class="space-y-3 text-xs text-[#695f57] pb-4 border-b border-[#a06e30]/20">
+              <div class="flex justify-between items-center">
+                <span id="summary-bottle-text">100 Botol Kopi (x Rp 20.000)</span>
+                <span id="summary-bottle-price" class="font-bold text-[#3b2214]">Rp 2.000.000</span>
+              </div>
+              <div id="summary-barista-row" class="hidden flex justify-between items-center text-amber-900">
+                <span>Barista Staffing (6 Jam)</span>
+                <span class="font-bold">+ Rp 500.000</span>
+              </div>
+              <div id="summary-machine-row" class="hidden flex justify-between items-center text-amber-900">
+                <span>Mesin Espresso Rental</span>
+                <span class="font-bold">+ Rp 1.000.000</span>
+              </div>
+              <div id="summary-vw-row" class="hidden flex justify-between items-center text-amber-900">
+                <span>VW Combi Mobile Bar</span>
+                <span class="font-bold">+ Rp 500.000</span>
+              </div>
+              <div class="flex justify-between items-center text-emerald-700 font-semibold">
+                <span>Ongkos Kirim Area Solo</span>
+                <span class="uppercase">Gratis (Free)</span>
+              </div>
+            </div>
+
+            <!-- Grand Total -->
+            <div class="pt-4 pb-6">
+              <span class="text-xs text-gray-500 block">Total Perkiraan Biaya:</span>
+              <div id="summary-total-price" class="font-serif text-3xl font-extrabold text-[#b07d38] mt-1">
+                Rp 2.000.000
+              </div>
+              <p class="text-[11px] text-gray-500 mt-1">
+                *Harga final dapat disesuaikan dengan kebutuhan khusus dan negosiasi volume.
+              </p>
+            </div>
+          </div>
+
+          <!-- Send to WhatsApp Button -->
+          <div>
+            <button 
+              id="send-estimate-wa" 
+              class="w-full py-4 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-[#25D366] hover:bg-[#20ba59] transition-all shadow-lg hover:shadow-xl flex items-center justify-center space-x-2 group"
+            >
+              <i class="fa-brands fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i>
+              <span>Pesan Paket Ini via WhatsApp</span>
+            </button>
+            <p class="text-[10px] text-gray-500 text-center mt-2">
+              Draf rincian pesanan akan otomatis tersusun di WhatsApp Anda.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TERMS & CONDITIONS -->
+  <section class="py-16 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl p-8 border border-[#a06e30]/20 shadow-sm">
+      <h3 class="font-serif text-xl font-bold text-[#3b2214] mb-4 flex items-center space-x-2">
+        <i class="fa-solid fa-clipboard-check text-[#b07d38]"></i>
+        <span>Ketentuan & Alur Pemesanan Bulk Order</span>
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#695f57] leading-relaxed">
+        <div class="space-y-2">
+          <p><strong>1. Minimal Pemesanan:</strong> Jumlah minimum order botolan 250ml adalah 100 pcs (bisa campur rasa Samanta, Caraka, Dahayu, dan Kastara).</p>
+          <p><strong>2. Waktu Konfirmasi:</strong> Pemesanan wajib dikonfirmasi paling lambat H-3 sebelum tanggal acara agar proses sangrai biji kopi dan produksi terjaga kesegarannya.</p>
+        </div>
+        <div class="space-y-2">
+          <p><strong>3. Pengiriman & Venue:</strong> Gratis pengiriman untuk seluruh area Kota Surakarta (Solo). Untuk luar kota (Karanganyar, Sukoharjo, Klaten, Boyolali) dikenakan ongkos kirim wajar.</p>
+          <p><strong>4. Sistem Pembayaran:</strong> Down Payment (DP) 50% saat tanggal dikonfirmasi, dan pelunasan 50% pada H-1 acara.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1a0e07] text-[#f4ede2] border-t border-[#a06e30]/30 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Main Row (Brand, Nav, Actions) -->
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 pb-8 border-b border-[#a06e30]/20 text-center lg:text-left">
+        
+        <!-- Brand & Info -->
+        <div class="flex flex-col sm:flex-row items-center space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+            <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-11 h-11 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+            <div class="text-left">
+              <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+                The Hidden Swargi
+              </span>
+              <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+                Roastery & Slowbar Solo
+              </span>
+            </div>
+          </a>
+          <span class="hidden sm:inline text-[#a06e30]/40">|</span>
+          <p class="text-xs text-white/60 font-light">
+            Jl. Jageran No. 1, Ketelan, Solo • Buka 07.00 – 00.00 WIB
+          </p>
+        </div>
+
+        <!-- Desktop Navigation (Matching Header 6 Links) -->
+        <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/80 font-medium">
+          <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+          <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+          <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+          <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+          <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+          <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+        </nav>
+
+        <!-- Action & Socials -->
+        <div class="flex items-center space-x-3">
+          <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+            <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+            <span>Pesan Online</span>
+          </button>
+          <div class="flex items-center space-x-2 text-white/75">
+            <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-xs"></i>
+            </a>
+            <a href="https://tiktok.com/@thehiddenswargi" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok text-xs"></i>
+            </a>
+            <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-3 text-center sm:text-left">
+        <p>© 2026 The Hidden Swargi. All Rights Reserved.</p>
+        <p class="font-serif italic text-white/50">A Hidden Place for Great Coffee in Solo</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CHAT BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex items-center space-x-3">
+    <div class="hidden sm:block bg-white text-[#3b2214] text-xs font-semibold py-2 px-3.5 rounded-full shadow-lg border border-[#a06e30]/20 whitespace-nowrap">
+      <span>Konsultasi paket catering? Chat kami!</span>
+    </div>
+    <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20tertarik%20dengan%20paket%20Bulk%20Order" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-3xl shadow-xl pulse-wa hover:scale-110 transition-transform" aria-label="WhatsApp The Hidden Swargi">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- DELIVERY MODAL POPUP -->
+  <div id="delivery-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl border border-[#a06e30]/30 animate-scale-up">
+      <button class="close-delivery-modal absolute top-5 right-5 text-gray-400 hover:text-gray-700 text-xl" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 rounded-full bg-[#f4ede2] text-[#b07d38] flex items-center justify-center text-2xl mx-auto mb-3">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-[#3b2214]">Pesan dari Rumah</h3>
+        <p class="text-xs text-[#695f57] mt-1">Pilih aplikasi pesan antar favorit Anda di Surakarta:</p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="https://gofood.link/a/KD7WoRf" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-rose-400 bg-rose-50/50 hover:bg-rose-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/gofood-logo.jpg" alt="Logo GoFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-rose-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GoFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Promo diskon & ongkir terjangkau</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-rose-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://app.grab.com/s/FJilIMoJ" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-emerald-400 bg-emerald-50/50 hover:bg-emerald-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/grabfood-logo.jpg" alt="Logo GrabFood" class="w-11 h-11 rounded-xl object-contain bg-white p-0.5 border border-emerald-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GrabFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Pengiriman cepat langsung ke lokasi</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-emerald-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://spf.shopee.co.id/BUaurY4Ng" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-orange-400 bg-orange-50/50 hover:bg-orange-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/shopeefood-logo.jpg" alt="Logo ShopeeFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-orange-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">ShopeeFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Gunakan voucher gratis ongkir Shopee</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-orange-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-gray-100 text-center">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="text-xs text-[#a06e30] font-semibold hover:underline">
+          <i class="fa-brands fa-whatsapp mr-1"></i> Pesanan partai besar? Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript & Real-Time Cost Estimator Logic -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slider = document.getElementById('bottle-qty-slider');
+      const qtyDisplay = document.getElementById('bottle-qty-display');
+      const summaryBottleText = document.getElementById('summary-bottle-text');
+      const summaryBottlePrice = document.getElementById('summary-bottle-price');
+
+      const addonBarista = document.getElementById('addon-barista');
+      const addonMachine = document.getElementById('addon-machine');
+      const addonVW = document.getElementById('addon-vw');
+
+      const rowBarista = document.getElementById('summary-barista-row');
+      const rowMachine = document.getElementById('summary-machine-row');
+      const rowVW = document.getElementById('summary-vw-row');
+
+      const totalPriceEl = document.getElementById('summary-total-price');
+      const sendWaBtn = document.getElementById('send-estimate-wa');
+
+      const BOTTLE_UNIT_PRICE = 20000;
+      const BARISTA_PRICE = 500000;
+      const MACHINE_PRICE = 1000000;
+      const VW_PRICE = 500000;
+
+      function formatRupiah(num) {
+        return 'Rp ' + num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      function updateEstimator() {
+        const qty = parseInt(slider.value, 10);
+        const bottleTotal = qty * BOTTLE_UNIT_PRICE;
+
+        qtyDisplay.textContent = `${qty} Botol`;
+        summaryBottleText.textContent = `${qty} Botol Kopi (x Rp 20.000)`;
+        summaryBottlePrice.textContent = formatRupiah(bottleTotal);
+
+        let grandTotal = bottleTotal;
+
+        if (addonBarista.checked) {
+          grandTotal += BARISTA_PRICE;
+          rowBarista.classList.remove('hidden');
+        } else {
+          rowBarista.classList.add('hidden');
+        }
+
+        if (addonMachine.checked) {
+          grandTotal += MACHINE_PRICE;
+          rowMachine.classList.remove('hidden');
+        } else {
+          rowMachine.classList.add('hidden');
+        }
+
+        if (addonVW.checked) {
+          grandTotal += VW_PRICE;
+          rowVW.classList.remove('hidden');
+        } else {
+          rowVW.classList.add('hidden');
+        }
+
+        totalPriceEl.textContent = formatRupiah(grandTotal);
+      }
+
+      slider.addEventListener('input', updateEstimator);
+      addonBarista.addEventListener('change', updateEstimator);
+      addonMachine.addEventListener('change', updateEstimator);
+      addonVW.addEventListener('change', updateEstimator);
+
+      // Initial run
+      updateEstimator();
+
+      // WhatsApp Message Generator
+      if (sendWaBtn) {
+        sendWaBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+
+          const qty = slider.value;
+          const name = document.getElementById('event-name').value.trim() || '[Belum diisi]';
+          const date = document.getElementById('event-date').value.trim() || '[Belum diisi]';
+          const loc = document.getElementById('event-location').value.trim() || 'Area Solo Raya';
+
+          const addons = [];
+          if (addonBarista.checked) addons.push('• Barista Staffing (6 Jam) - Rp 500.000');
+          if (addonMachine.checked) addons.push('• Sewa Mesin Espresso Komersial - Rp 1.000.000');
+          if (addonVW.checked) addons.push('• Sewa VW Combi Classic Mobile Bar - Rp 500.000');
+
+          const addonText = addons.length > 0 ? addons.join('\n') : '• (Tanpa layanan tambahan)';
+          const total = totalPriceEl.textContent;
+
+          const waText = 
+`Halo The Hidden Swargi,
+Saya ingin memesan / konsultasi paket Bulk Order & Event Catering:
+
+*Nama Pemesan:* ${name}
+*Rencana Tanggal Acara:* ${date}
+*Lokasi Acara:* ${loc}
+
+*Rincian Paket:*
+• Jumlah Kopi Botolan: ${qty} Botol (250ml)
+• Pilihan Rasa: Campur (Samanta, Caraka, Dahayu, Kastara)
+
+*Layanan Tambahan (Add-On):*
+${addonText}
+
+*Estimasi Total Biaya:* ${total}
+
+Mohon konfirmasi ketersediaan jadwal dan tata cara pemesanannya ya. Terima kasih!`;
+
+          const waUrl = `https://wa.me/6285712821662?text=${encodeURIComponent(waText)}`;
+          window.open(waUrl, '_blank');
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kritik & Saran - The Hidden Swargi Coffee Roastery Solo</title>
+  <meta name="description" content="Formulir kritik, saran, dan evaluasi kepuasan pelanggan The Hidden Swargi Solo. Nilai rasa kopi, keramahan barista, dan kenyamanan ruang Joglo kami.">
+  <meta name="keywords" content="kritik saran the hidden swargi, ulasan swargi solo, review the hidden swargi coffee, feedback pelanggan swargi">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kritik & Saran - The Hidden Swargi Solo">
+  <meta property="og:description" content="Suara Anda sangat berarti bagi perkembangan The Hidden Swargi. Berikan rating dan masukan langsung ke tim kami.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/swargi-facade-clean.jpg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#25140b',
+            'espresso-dark': '#1a0e07',
+            brown: '#3b2214',
+            amber: '#a06e30',
+            caramel: '#b07d38',
+            gold: '#c9934e',
+            cream: '#fdfbf7',
+            'cream-dark': '#f4ede2',
+            'warm-gray': '#695f57'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            editorial: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#fdfbf7] text-[#2d2621] antialiased selection:bg-[#a06e30] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <aside aria-label="Pengumuman" class="bg-[#25140b] text-[#f4ede2] text-xs py-2 px-4 border-b border-[#a06e30]/30 hidden sm:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center tracking-wide">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Suara Pelanggan Swargi:</strong> Setiap kritik & saran membangun akan langsung dievaluasi oleh manajemen roastery kami.</span>
+      </div>
+      <div class="flex items-center space-x-6 text-xs">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="hover:text-[#c9934e] transition-colors"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> WhatsApp Manajer</a>
+        <a href="contact.html" class="hover:text-[#c9934e] transition-colors"><i class="fa-solid fa-location-dot mr-1 text-[#c9934e]"></i> Lokasi Kedai</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- HEADER & NAVBAR -->
+  <header id="navbar" class="relative w-full z-40 py-4 bg-[#25140b] border-b border-[#a06e30]/20 shadow-md">
+    <div id="nav-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+        <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-10 h-10 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+        <div class="text-left">
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+            The Hidden Swargi
+          </span>
+          <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+            Roastery & Slowbar Solo
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-white/90">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+        <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+        <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+        <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+        <a href="feedback.html" class="text-[#c9934e] font-bold border-b-2 border-[#c9934e] pb-0.5">Kritik & Saran</a>
+        <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+          <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+          <span>Pesan Online</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-[#c9934e] p-2 focus:outline-none" aria-label="Buka Menu">
+        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OUT DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-[#25140b]/98 text-white transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#a06e30]/30">
+        <a href="index.html" class="flex items-center space-x-3">
+          <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-9 h-9 rounded-full object-cover border border-[#c9934e]/50">
+          <span class="font-serif text-xl font-bold">The Hidden Swargi</span>
+        </a>
+        <button id="close-mobile-menu" class="text-white hover:text-[#c9934e] text-2xl" aria-label="Tutup Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col space-y-4 pt-8 text-lg font-serif">
+        <a href="index.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Beranda</a>
+        <a href="menu.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Daftar Menu</a>
+        <a href="space.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Suasana & Ruang</a>
+        <a href="bulk-order.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Paket Bulk Order & Catering</a>
+        <a href="articles.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Artikel & Jurnal</a>
+        <a href="feedback.html" class="mobile-nav-link text-[#c9934e] font-bold py-1">Kritik & Saran</a>
+        <a href="contact.html" class="mobile-nav-link hover:text-[#c9934e] transition-colors py-1">Kontak & Lokasi</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3 pt-6 border-t border-[#a06e30]/30">
+      <button class="open-delivery-modal w-full py-3 rounded-full text-center font-semibold text-sm bg-white/10 hover:bg-white/20 transition-all flex items-center justify-center space-x-2">
+        <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+        <span>Pesan via GoFood / Grab / Shopee</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE HERO BANNER -->
+  <section class="bg-pattern-coffee text-white pt-16 pb-20 relative overflow-hidden">
+    <div class="absolute inset-0 hero-vignette pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex justify-center items-center space-x-2 text-xs text-white/60 mb-4 font-medium">
+        <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+        <span>/</span>
+        <span class="text-[#c9934e]">Kritik & Saran</span>
+      </nav>
+
+      <span class="inline-block text-[#c9934e] font-editorial italic text-xl sm:text-2xl tracking-wider mb-2">
+        Your Voice Matters to Our Growth
+      </span>
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5 leading-tight">
+        Kritik, Saran & Evaluasi <br class="hidden sm:inline">Kepuasan Pelanggan
+      </h1>
+      <p class="text-white/80 text-sm sm:text-base max-w-2xl mx-auto font-light leading-relaxed">
+        Kami percaya secangkir kopi terbaik tercipta dari proses mendengar. Berikan penilaian jujur Anda seputar rasa seduhan, hidangan, pelayanan, maupun kenyamanan ruang kami.
+      </p>
+
+      <div class="mt-8 flex justify-center items-center space-x-4 text-xs text-[#c9934e] font-semibold">
+        <span><i class="fa-solid fa-shield-halved mr-1"></i> Anonimitas Terjamin (Opsional)</span>
+        <span>•</span>
+        <span><i class="fa-solid fa-bolt mr-1"></i> Evaluasi Langsung oleh Manajemen</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAIN FEEDBACK FORM & STAR RATING SECTION -->
+  <main class="py-16 lg:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex-1">
+    <div class="bg-white rounded-3xl border-2 border-[#a06e30]/30 shadow-2xl p-6 sm:p-12 relative">
+      
+      <div class="mb-10 text-center">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Formulir Evaluasi</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#3b2214] mt-1 mb-2">
+          Bagaimana Pengalaman Anda di Swargi?
+        </h2>
+        <p class="text-xs sm:text-sm text-[#695f57]">
+          Silakan berikan rating bintang 1 hingga 5 pada 5 aspek utama di bawah ini:
+        </p>
+      </div>
+
+      <form id="feedback-form" class="space-y-8">
+        
+        <!-- 5-DIMENSION STAR RATINGS -->
+        <div class="bg-[#fdfbf7] p-6 rounded-3xl border border-[#a06e30]/20 space-y-5">
+          
+          <!-- Rating 1: Coffee & Beverage -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#f4ede2] gap-2">
+            <div>
+              <span class="font-serif font-bold text-sm text-[#3b2214] block">1. Cita Rasa Kopi & Minuman</span>
+              <span class="text-[11px] text-[#695f57]">Espresso, signature mocktail, cold brew, dan minuman non-kopi</span>
+            </div>
+            <div class="star-rating flex items-center space-x-1.5 text-2xl text-gray-300" data-metric="coffee">
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="1"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="2"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="3"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="4"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="5"><i class="fa-solid fa-star"></i></button>
+            </div>
+          </div>
+
+          <!-- Rating 2: Food & Desserts -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#f4ede2] gap-2">
+            <div>
+              <span class="font-serif font-bold text-sm text-[#3b2214] block">2. Makanan & Dessert (Poured Tiramisu/Pasta)</span>
+              <span class="text-[11px] text-[#695f57]">Kelezatan, porsi, dan kesegaran penyajian makanan</span>
+            </div>
+            <div class="star-rating flex items-center space-x-1.5 text-2xl text-gray-300" data-metric="food">
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="1"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="2"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="3"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="4"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="5"><i class="fa-solid fa-star"></i></button>
+            </div>
+          </div>
+
+          <!-- Rating 3: Barista Service -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#f4ede2] gap-2">
+            <div>
+              <span class="font-serif font-bold text-sm text-[#3b2214] block">3. Keramahan & Kecepatan Pelayanan</span>
+              <span class="text-[11px] text-[#695f57]">Sikap barista, keramahan komunikasi, dan durasi penyajian</span>
+            </div>
+            <div class="star-rating flex items-center space-x-1.5 text-2xl text-gray-300" data-metric="service">
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="1"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="2"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="3"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="4"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="5"><i class="fa-solid fa-star"></i></button>
+            </div>
+          </div>
+
+          <!-- Rating 4: Ambiance & Cleanliness -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#f4ede2] gap-2">
+            <div>
+              <span class="font-serif font-bold text-sm text-[#3b2214] block">4. Kenyamanan Ruang Joglo & Kebersihan</span>
+              <span class="text-[11px] text-[#695f57]">Suhu AC, kenyamanan kursi, musik, kebersihan meja & toilet</span>
+            </div>
+            <div class="star-rating flex items-center space-x-1.5 text-2xl text-gray-300" data-metric="ambiance">
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="1"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="2"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="3"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="4"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="5"><i class="fa-solid fa-star"></i></button>
+            </div>
+          </div>
+
+          <!-- Rating 5: Facilities & Parking -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <span class="font-serif font-bold text-sm text-[#3b2214] block">5. Fasilitas (Wi-Fi, Colokan & Akses Parkir)</span>
+              <span class="text-[11px] text-[#695f57]">Kestabilan internet, ketersediaan colokan, dan lahan parkir mobil</span>
+            </div>
+            <div class="star-rating flex items-center space-x-1.5 text-2xl text-gray-300" data-metric="facilities">
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="1"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="2"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="3"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="4"><i class="fa-solid fa-star"></i></button>
+              <button type="button" class="star-btn hover:text-amber-500 focus:outline-none transition-colors" data-val="5"><i class="fa-solid fa-star"></i></button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CUSTOMER DETAILS (OPTIONAL FOR PRIVACY) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="reviewer-name" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+              Nama Anda (Boleh Kosong / Anonim)
+            </label>
+            <input 
+              type="text" 
+              id="reviewer-name" 
+              placeholder="Contoh: Rian atau Kosongkan jika ingin anonim" 
+              class="w-full p-3.5 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38]"
+            >
+          </div>
+
+          <div>
+            <label for="feedback-category" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+              Kategori Masukan
+            </label>
+            <select 
+              id="feedback-category" 
+              class="w-full p-3.5 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38]"
+            >
+              <option value="Saran & Masukan Membangun">Saran & Masukan Membangun</option>
+              <option value="Pujian & Kesan Positif">Pujian & Kesan Positif</option>
+              <option value="Kritik Mutu Rasa Kopi / Makanan">Kritik Mutu Rasa Kopi / Makanan</option>
+              <option value="Catatan Pelayanan Staf / Barista">Catatan Pelayanan Staf / Barista</option>
+              <option value="Saran Fasilitas & Parkir">Saran Fasilitas & Parkir</option>
+              <option value="Permintaan Menu Baru">Permintaan Menu Baru</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- MESSAGE TEXTAREA -->
+        <div>
+          <label for="feedback-text" class="block text-xs font-bold text-[#3b2214] uppercase tracking-wider mb-2">
+            Uraian Kritik, Saran, atau Catatan Anda <span class="text-rose-500">*</span>
+          </label>
+          <textarea 
+            id="feedback-text" 
+            rows="5" 
+            required 
+            placeholder="Tuliskan masukan atau pengalaman Anda secara leluasa di sini... Kami sangat menghargai setiap saran yang Anda berikan." 
+            class="w-full p-4 rounded-2xl border border-[#a06e30]/30 bg-[#fdfbf7] text-xs sm:text-sm focus:outline-none focus:border-[#b07d38] leading-relaxed resize-none"
+          ></textarea>
+        </div>
+
+        <!-- ACTION BUTTONS: DUAL SUBMISSION -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+          
+          <!-- Submit Option 1: WhatsApp Direct -->
+          <button 
+            type="button" 
+            id="submit-wa-btn" 
+            class="py-4 px-6 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-[#25D366] hover:bg-[#20ba59] transition-all shadow-lg hover:shadow-xl flex items-center justify-center space-x-2"
+          >
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Kirim via WhatsApp Admin</span>
+          </button>
+
+          <!-- Submit Option 2: Save to LocalStorage / Web History -->
+          <button 
+            type="submit" 
+            id="submit-local-btn" 
+            class="btn-pill-amber py-4 px-6 rounded-full text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2"
+          >
+            <i class="fa-solid fa-floppy-disk text-sm"></i>
+            <span>Kirim & Simpan Ulasan</span>
+          </button>
+
+        </div>
+
+      </form>
+
+      <!-- SUCCESS MODAL POPUP -->
+      <div id="feedback-success-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl border border-[#a06e30]/30">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-[#3b2214]">Terima Kasih Banyak!</h3>
+          <p class="text-xs sm:text-sm text-[#695f57] mt-2 mb-6 leading-relaxed">
+            Masukan Anda telah berhasil tersimpan dan akan segera dievaluasi oleh tim The Hidden Swargi untuk menjaga mutu dan kenyamanan kedai kami.
+          </p>
+          <button id="close-success-btn" class="btn-pill-amber w-full py-3 rounded-full text-xs font-bold uppercase tracking-wider">
+            Tutup
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SAVED FEEDBACK SPOTLIGHT (LOCAL STORAGE PERSISTENCE) -->
+    <div class="mt-16">
+      <div class="text-center mb-8">
+        <span class="text-xs uppercase font-bold tracking-widest text-[#a06e30]">Riwayat Masukan Komunitas</span>
+        <h3 class="font-serif text-2xl font-bold text-[#3b2214] mt-1">
+          Catatan & Apresiasi Pengunjung
+        </h3>
+      </div>
+
+      <div id="feedback-history-list" class="space-y-4">
+        <!-- Default Demo Spotlight Card 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center space-x-3">
+              <div class="w-8 h-8 rounded-full bg-[#b07d38] text-white flex items-center justify-center text-xs font-bold">
+                A
+              </div>
+              <div>
+                <h4 class="font-bold text-xs text-[#3b2214]">Anonim (Pelanggan WFC)</h4>
+                <span class="text-[10px] text-gray-400">Kemarin • Saran & Masukan Membangun</span>
+              </div>
+            </div>
+            <div class="flex text-amber-500 text-xs">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+          <p class="text-xs text-[#695f57] italic leading-relaxed">
+            "Kopinya konsisten enak banget, terutama Gandasuli mocktail. Colokan di meja dekat pintu kaca outdoor sempat agak longgar, semoga bisa dicek. Selebihnya juara!"
+          </p>
+        </div>
+
+        <!-- Default Demo Spotlight Card 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-[#a06e30]/20 shadow-sm flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center space-x-3">
+              <div class="w-8 h-8 rounded-full bg-[#3b2214] text-[#c9934e] flex items-center justify-center text-xs font-bold">
+                F
+              </div>
+              <div>
+                <h4 class="font-bold text-xs text-[#3b2214]">Fajar Nugraha</h4>
+                <span class="text-[10px] text-gray-400">3 hari lalu • Pujian & Kesan Positif</span>
+              </div>
+            </div>
+            <div class="flex text-amber-500 text-xs">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+          <p class="text-xs text-[#695f57] italic leading-relaxed">
+            "Poured tiramisu beneran creamy lumer di mulut. Baristanya ramah banget waktu saya tanya-tanya karakter biji kopi Flores Bajawa. Sukses terus Swargi!"
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1a0e07] text-[#f4ede2] border-t border-[#a06e30]/30 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Main Row (Brand, Nav, Actions) -->
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 pb-8 border-b border-[#a06e30]/20 text-center lg:text-left">
+        
+        <!-- Brand & Info -->
+        <div class="flex flex-col sm:flex-row items-center space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="index.html" class="flex items-center space-x-3 group" aria-label="Beranda The Hidden Swargi">
+            <img src="assets/images/logo.jpg" alt="Logo The Hidden Swargi" class="w-11 h-11 rounded-full object-cover border border-[#c9934e]/50 shadow-md group-hover:scale-105 transition-transform">
+            <div class="text-left">
+              <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-[#c9934e] transition-colors">
+                The Hidden Swargi
+              </span>
+              <span class="block text-[10px] uppercase tracking-widest text-[#c9934e] font-semibold -mt-1">
+                Roastery & Slowbar Solo
+              </span>
+            </div>
+          </a>
+          <span class="hidden sm:inline text-[#a06e30]/40">|</span>
+          <p class="text-xs text-white/60 font-light">
+            Jl. Jageran No. 1, Ketelan, Solo • Buka 07.00 – 00.00 WIB
+          </p>
+        </div>
+
+        <!-- Desktop Navigation (Matching Header 6 Links) -->
+        <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/80 font-medium">
+          <a href="index.html" class="hover:text-[#c9934e] transition-colors">Beranda</a>
+          <a href="menu.html" class="hover:text-[#c9934e] transition-colors">Daftar Menu</a>
+          <a href="space.html" class="hover:text-[#c9934e] transition-colors">Suasana Ruang</a>
+          <a href="bulk-order.html" class="hover:text-[#c9934e] transition-colors">Paket Event</a>
+          <a href="articles.html" class="hover:text-[#c9934e] transition-colors">Artikel</a>
+          <a href="contact.html" class="hover:text-[#c9934e] transition-colors">Kontak</a>
+        </nav>
+
+        <!-- Action & Socials -->
+        <div class="flex items-center space-x-3">
+          <button class="open-delivery-modal px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#b07d38]/80 hover:bg-[#b07d38] transition-all flex items-center space-x-2 shadow-sm">
+            <i class="fa-solid fa-motorcycle text-[#c9934e]"></i>
+            <span>Pesan Online</span>
+          </button>
+          <div class="flex items-center space-x-2 text-white/75">
+            <a href="https://instagram.com/thehiddenswargi.coffee" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-xs"></i>
+            </a>
+            <a href="https://tiktok.com/@thehiddenswargi" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok text-xs"></i>
+            </a>
+            <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/5 hover:bg-[#b07d38] hover:text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/40 gap-3 text-center sm:text-left">
+        <p>© 2026 The Hidden Swargi. All Rights Reserved.</p>
+        <p class="font-serif italic text-white/50">A Hidden Place for Great Coffee in Solo</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CHAT BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40 flex items-center space-x-3">
+    <div class="hidden sm:block bg-white text-[#3b2214] text-xs font-semibold py-2 px-3.5 rounded-full shadow-lg border border-[#a06e30]/20 whitespace-nowrap">
+      <span>Mau beri masukan langsung? Chat kami!</span>
+    </div>
+    <a href="https://wa.me/6285712821662?text=Halo%20The%20Hidden%20Swargi,%20saya%20ingin%20memberikan%20masukan" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-3xl shadow-xl pulse-wa hover:scale-110 transition-transform" aria-label="WhatsApp The Hidden Swargi">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- DELIVERY MODAL POPUP -->
+  <div id="delivery-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl border border-[#a06e30]/30 animate-scale-up">
+      <button class="close-delivery-modal absolute top-5 right-5 text-gray-400 hover:text-gray-700 text-xl" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 rounded-full bg-[#f4ede2] text-[#b07d38] flex items-center justify-center text-2xl mx-auto mb-3">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-[#3b2214]">Pesan dari Rumah</h3>
+        <p class="text-xs text-[#695f57] mt-1">Pilih aplikasi pesan antar favorit Anda di Surakarta:</p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="https://gofood.link/a/KD7WoRf" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-rose-400 bg-rose-50/50 hover:bg-rose-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/gofood-logo.jpg" alt="Logo GoFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-rose-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GoFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Promo diskon & ongkir terjangkau</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-rose-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://app.grab.com/s/FJilIMoJ" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-emerald-400 bg-emerald-50/50 hover:bg-emerald-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/grabfood-logo.jpg" alt="Logo GrabFood" class="w-11 h-11 rounded-xl object-contain bg-white p-0.5 border border-emerald-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">GrabFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Pengiriman cepat langsung ke lokasi</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-emerald-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <a href="https://spf.shopee.co.id/BUaurY4Ng" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl border border-gray-100 hover:border-orange-400 bg-orange-50/50 hover:bg-orange-50 transition-all group">
+          <div class="flex items-center space-x-3">
+            <img src="assets/images/shopeefood-logo.jpg" alt="Logo ShopeeFood" class="w-11 h-11 rounded-xl object-contain bg-white p-1 border border-orange-200 shadow-xs shrink-0">
+            <div>
+              <h4 class="font-bold text-sm text-[#3b2214]">ShopeeFood Solo</h4>
+              <span class="text-[10px] text-[#695f57]">Gunakan voucher gratis ongkir Shopee</span>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right text-orange-600 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-gray-100 text-center">
+        <a href="https://wa.me/6285712821662" target="_blank" rel="noopener" class="text-xs text-[#a06e30] font-semibold hover:underline">
+          <i class="fa-brands fa-whatsapp mr-1"></i> Pesanan partai besar? Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript & Star Rating Logic -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Star Rating Interactive Handlers
+      const ratings = {
+        coffee: 5,
+        food: 5,
+        service: 5,
+        ambiance: 5,
+        facilities: 5
+      };
+
+      const ratingGroups = document.querySelectorAll('.star-rating');
+
+      ratingGroups.forEach(group => {
+        const metric = group.dataset.metric;
+        const buttons = group.querySelectorAll('.star-btn');
+
+        function setStars(val) {
+          ratings[metric] = val;
+          buttons.forEach((btn, idx) => {
+            if (idx < val) {
+              btn.classList.add('text-amber-500');
+              btn.classList.remove('text-gray-300');
+            } else {
+              btn.classList.remove('text-amber-500');
+              btn.classList.add('text-gray-300');
+            }
+          });
+        }
+
+        // Default all to 5 stars
+        setStars(5);
+
+        buttons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const val = parseInt(btn.dataset.val, 10);
+            setStars(val);
+          });
+        });
+      });
+
+      // 2. WhatsApp Submission Builder
+      const submitWaBtn = document.getElementById('submit-wa-btn');
+      if (submitWaBtn) {
+        submitWaBtn.addEventListener('click', () => {
+          const name = document.getElementById('reviewer-name').value.trim() || 'Anonim / Pelanggan Swargi';
+          const category = document.getElementById('feedback-category').value;
+          const text = document.getElementById('feedback-text').value.trim();
+
+          if (!text) {
+            alert('Mohon tuliskan isi masukan atau catatan Anda sebelum mengirim.');
+            document.getElementById('feedback-text').focus();
+            return;
+          }
+
+          const starSymbols = (num) => '⭐'.repeat(num);
+
+          const waMsg = 
+`Halo Manajemen The Hidden Swargi,
+Saya ingin menyampaikan evaluasi / ulasan pengunjung:
+
+*Nama Pengunjung:* ${name}
+*Kategori Masukan:* ${category}
+
+*Penilaian Rating:*
+• Rasa Kopi & Minuman: ${starSymbols(ratings.coffee)} (${ratings.coffee}/5)
+• Makanan & Dessert: ${starSymbols(ratings.food)} (${ratings.food}/5)
+• Pelayanan Barista: ${starSymbols(ratings.service)} (${ratings.service}/5)
+• Suasana Ruang & Kebersihan: ${starSymbols(ratings.ambiance)} (${ratings.ambiance}/5)
+• Fasilitas & Parkir: ${starSymbols(ratings.facilities)} (${ratings.facilities}/5)
+
+*Isi Catatan / Masukan:*
+"${text}"
+
+Semoga masukan ini bermanfaat untuk perkembangan Swargi. Sukses selalu!`;
+
+          const waUrl = `https://wa.me/6285712821662?text=${encodeURIComponent(waMsg)}`;
+          window.open(waUrl, '_blank');
+        });
+      }
+
+      // 3. Local Form Submission & Persistence
+      const feedbackForm = document.getElementById('feedback-form');
+      const successModal = document.getElementById('feedback-success-modal');
+      const closeSuccessBtn = document.getElementById('close-success-btn');
+      const historyList = document.getElementById('feedback-history-list');
+
+      if (feedbackForm) {
+        feedbackForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('reviewer-name').value.trim() || 'Anonim';
+          const category = document.getElementById('feedback-category').value;
+          const text = document.getElementById('feedback-text').value.trim();
+
+          if (!text) return;
+
+          // Create new spotlight card dynamically
+          const newCard = document.createElement('div');
+          newCard.className = 'bg-white rounded-2xl p-6 border-2 border-emerald-500/40 shadow-md flex flex-col justify-between animate-fade-in';
+          
+          const avgRating = Math.round((ratings.coffee + ratings.food + ratings.service + ratings.ambiance + ratings.facilities) / 5);
+          const starsHtml = '<i class="fa-solid fa-star text-amber-500"></i>'.repeat(avgRating);
+
+          newCard.innerHTML = `
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-full bg-[#b07d38] text-white flex items-center justify-center text-xs font-bold">
+                  ${name.charAt(0).toUpperCase()}
+                </div>
+                <div>
+                  <h4 class="font-bold text-xs text-[#3b2214]">${name}</h4>
+                  <span class="text-[10px] text-emerald-600 font-semibold">Baru Saja • ${category}</span>
+                </div>
+              </div>
+              <div class="flex text-amber-500 text-xs">
+                ${starsHtml}
+              </div>
+            </div>
+            <p class="text-xs text-[#695f57] italic leading-relaxed">
+              "${text}"
+            </p>
+          `;
+
+          // Insert at top of list
+          historyList.insertBefore(newCard, historyList.firstChild);
+
+          // Show modal
+          successModal.classList.remove('hidden');
+          successModal.classList.add('flex');
+          document.body.classList.add('overflow-hidden');
+
+          // Reset text
+          document.getElementById('feedback-text').value = '';
+        });
+      }
+
+      if (closeSuccessBtn && successModal) {
+        closeSuccessBtn.addEventListener('click', () => {
+          successModal.classList.add('hidden');
+          successModal.classList.remove('flex');
+          document.body.classList.remove('overflow-hidden');
+        });
+
+        successModal.addEventListener('click', (e) => {
+          if (e.target === successModal) {
+            successModal.classList.add('hidden');
+            successModal.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
